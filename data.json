@@ -1,231 +1,231 @@
 {
- "updated": "2026-11-28T15:26:15Z",
+ "updated": "2026-11-28T23:38:14Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
+    9,
     8,
-    7,
     1,
-    718,
-    568
+    828,
+    654
    ],
    [
     2,
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    9,
     8,
-    7,
     1,
-    655,
-    566
+    736,
+    643
    ],
    [
     3,
     "DE MORRO FINO CANTBASKET04",
-    8,
+    9,
     7,
-    1,
-    730,
-    670
+    2,
+    816,
+    780
    ],
    [
     4,
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    8,
+    "IRUKI TAKE",
+    9,
     6,
-    2,
-    658,
-    601
+    3,
+    737,
+    677
    ],
    [
     5,
-    "IRUKI TAKE",
-    8,
-    5,
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    9,
+    6,
     3,
-    661,
-    611
+    735,
+    682
    ],
    [
     6,
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    8,
+    9,
     5,
-    3,
-    685,
-    687
+    4,
+    751,
+    763
    ],
    [
     7,
     "ULACIA ZKE",
-    8,
+    9,
     4,
-    4,
-    669,
-    635
+    5,
+    756,
+    729
    ],
    [
     8,
-    "SAN PRUDENCIO",
-    8,
-    3,
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    9,
+    4,
     5,
-    591,
-    630
+    755,
+    830
    ],
    [
     9,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    8,
+    "TABIRAKO BAQUE",
+    9,
     3,
-    5,
-    624,
-    678
+    6,
+    643,
+    661
    ],
    [
     10,
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    8,
+    "SAN PRUDENCIO",
+    9,
     3,
-    5,
-    659,
-    745
+    6,
+    657,
+    699
    ],
    [
     11,
-    "TABIRAKO BAQUE",
-    8,
-    2,
+    "LISDATA BEZANA",
+    9,
+    3,
     6,
-    580,
-    601
+    742,
+    785
    ],
    [
     12,
-    "LISDATA BEZANA",
-    8,
-    2,
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    9,
+    3,
     6,
-    648,
-    698
+    684,
+    741
    ],
    [
     13,
     "BALONCESTO LA FLECHA",
-    8,
+    9,
     2,
-    6,
-    639,
-    721
+    7,
+    724,
+    817
    ],
    [
     14,
     "MEGACALZADO ARDOI",
+    9,
+    1,
     8,
-    0,
-    8,
-    534,
-    640
+    603,
+    706
    ]
   ],
   "j1": [
    [
-    "IRUKI TAKE",
-    "SAN PRUDENCIO",
-    "100-62",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536713"
-   ],
-   [
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "TABIRAKO BAQUE",
-    "74-80",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536710"
-   ],
-   [
-    "DE MORRO FINO CANTBASKET04",
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "92-87",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536716"
-   ],
-   [
-    "MEGACALZADO ARDOI",
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "72-77",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536714"
-   ],
-   [
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "79-65",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536715"
-   ],
-   [
-    "ULACIA ZKE",
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "102-108",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536712"
-   ],
-   [
-    "BALONCESTO LA FLECHA",
-    "LISDATA BEZANA",
-    "92-77",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536711"
-   ]
-  ],
-  "j2": [
-   [
     "TEKNEI BIZKAIA ZORNOTZA",
     "DE MORRO FINO CANTBASKET04",
-    "28/11 · 18:30",
+    "110-86",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536718"
    ],
    [
     "SAN PRUDENCIO",
     "MEGACALZADO ARDOI",
-    "28/11 · 19:00",
+    "66-69",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536720"
    ],
    [
     "LISDATA BEZANA",
     "ULACIA ZKE",
-    "28/11 · 19:00",
+    "94-87",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536722"
    ],
    [
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
     "BALONCESTO LA FLECHA",
-    "28/11 · 19:00",
+    "96-85",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536723"
    ],
    [
     "TABIRAKO BAQUE",
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "28/11 · 19:00",
+    "63-60",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536717"
    ],
    [
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
     "IRUKI TAKE",
-    "28/11 · 20:00",
+    "66-76",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536721"
    ],
    [
     "RESTAURANTE LOS ARCOS CB SOLARES",
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "28/11 · 20:30",
+    "77-81",
+    "28/11",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536719"
    ]
   ],
-  "round": 9
+  "j2": [
+   [
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "04/12 · 20:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
+   ],
+   [
+    "IRUKI TAKE",
+    "LISDATA BEZANA",
+    "05/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536726"
+   ],
+   [
+    "DE MORRO FINO CANTBASKET04",
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "05/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
+   ],
+   [
+    "MEGACALZADO ARDOI",
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "05/12 · 19:45",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
+   ],
+   [
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "SAN PRUDENCIO",
+    "06/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536728"
+   ],
+   [
+    "ULACIA ZKE",
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "06/12 · 18:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "TABIRAKO BAQUE",
+    "06/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536724"
+   ]
+  ],
+  "round": 10
  },
  "STAT": {
   "senior-m-1": {
@@ -6433,16 +6433,16 @@
   },
   {
    "date": "2026-11-13",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHQ2U25LU0hEdmVEcDJIcmZCZTRZZWFqQk8wQUFQU0p5Wklyejh2Q3Jjd19RQ1A1SmwxMThWNDV1RWRGMU83V0NidjRKNkN2VW51V2g0XzAxMHFRd2liRnlZY1JNeXRnY1F5N204Z21jUVFsaFgyaHF0ZlR5RlR0NVg2YW5FZmtkYVpNNFhURzJ3ZG1BTzBMcXpJRTJHNFNER1hGb3BVT1FIdGlZenJYVnY4dG5HaDAxWWVFQ01WUC05ZWpuYWEyUTZTUXNrRnpuUHhGcWpKN2g?oc=5",
-   "title": "El Hotel 4Postes, con ambición y ganas ante el Lisdata Bezana",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSThBSElncjJNT3dVZDRmcjZIOW1mTzJHd25rbm5rTWxSWENkTTlkNkZLVVhoclJxRDdBaTZiZ0hnRFRBUkw0TlhIVjA0STlHRDNrdXk3bHBEaU9RczNSeGdTVXNXeDRSQ2VpbElsQUNJd21LRGFFY2xVblNtdjlSdlBZaUJzRkI5azBnN256SEpETzRmRjcxWHJFNzV3b2lWRk5TMHJBc1gtZVFycVVsVmRHUFdDWlM5U1RuQg?oc=5",
+   "title": "El Óbila, a romper la maldición y lograr su primera victoria a domicilio en la cancha del Bezana",
    "body": ""
   },
   {
    "date": "2026-11-13",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSThBSElncjJNT3dVZDRmcjZIOW1mTzJHd25rbm5rTWxSWENkTTlkNkZLVVhoclJxRDdBaTZiZ0hnRFRBUkw0TlhIVjA0STlHRDNrdXk3bHBEaU9RczNSeGdTVXNXeDRSQ2VpbElsQUNJd21LRGFFY2xVblNtdjlSdlBZaUJzRkI5azBnN256SEpETzRmRjcxWHJFNzV3b2lWRk5TMHJBc1gtZVFycVVsVmRHUFdDWlM5U1RuQg?oc=5",
-   "title": "El Óbila, a romper la maldición y lograr su primera victoria a domicilio en la cancha del Bezana",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHQ2U25LU0hEdmVEcDJIcmZCZTRZZWFqQk8wQUFQU0p5Wklyejh2Q3Jjd19RQ1A1SmwxMThWNDV1RWRGMU83V0NidjRKNkN2VW51V2g0XzAxMHFRd2liRnlZY1JNeXRnY1F5N204Z21jUVFsaFgyaHF0ZlR5RlR0NVg2YW5FZmtkYVpNNFhURzJ3ZG1BTzBMcXpJRTJHNFNER1hGb3BVT1FIdGlZenJYVnY4dG5HaDAxWWVFQ01WUC05ZWpuYWEyUTZTUXNrRnpuUHhGcWpKN2g?oc=5",
+   "title": "El Hotel 4Postes, con ambición y ganas ante el Lisdata Bezana",
    "body": ""
   },
   {
@@ -6503,16 +6503,16 @@
   },
   {
    "date": "2026-10-24",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFA0MDdnMmt0LXgwRGNvSmZ2NWpSVjZDVmlWTTVCaEk2ZElDbF9Neng5V3JsU2xGdnFTY3lNVmZXcGtkenhWa0xoc296VndrQnFtcFFHQXBxc01BOHZKbjBDQlBpdjNIYVZZOVZCUjBUOHhxcnNtdkQtRndrVjYxRE4zaXYydnNNb01XTVEtWEIxUjFmclJiZ1ZyZXJwaWlWc1F4UFJ0MGZVUnhNcDJiMTBJSWdYYlJYTHprT1Jkaw?oc=5",
-   "title": "Al Hotel 4Postes le falto un 'poco' de todo",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnJUTldqT3haN1hrb3hRcE02bjhYdmN0c21YR053dC1kckYxX3NrOGowQkZ0OTV3ODBGMkhkWEV2YVFtYnA1MmQzcXI5dUJLck81OEJpRU5YOXM4VmtLMV9XTXhwUi0xQTB3Y0loREhiNG1DcW8yQ3J4V2JJcU0wTHBINjNJOTY0emJSZy05RDVKcl9qSFg1bXM5bnJqZnpxbjV1YmppakRHZw?oc=5",
+   "title": "El Óbila recibe al invicto Solares en busca de su segundo triunfo de la temporada",
    "body": ""
   },
   {
    "date": "2026-10-24",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnJUTldqT3haN1hrb3hRcE02bjhYdmN0c21YR053dC1kckYxX3NrOGowQkZ0OTV3ODBGMkhkWEV2YVFtYnA1MmQzcXI5dUJLck81OEJpRU5YOXM4VmtLMV9XTXhwUi0xQTB3Y0loREhiNG1DcW8yQ3J4V2JJcU0wTHBINjNJOTY0emJSZy05RDVKcl9qSFg1bXM5bnJqZnpxbjV1YmppakRHZw?oc=5",
-   "title": "El Óbila recibe al invicto Solares en busca de su segundo triunfo de la temporada",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFA0MDdnMmt0LXgwRGNvSmZ2NWpSVjZDVmlWTTVCaEk2ZElDbF9Neng5V3JsU2xGdnFTY3lNVmZXcGtkenhWa0xoc296VndrQnFtcFFHQXBxc01BOHZKbjBDQlBpdjNIYVZZOVZCUjBUOHhxcnNtdkQtRndrVjYxRE4zaXYydnNNb01XTVEtWEIxUjFmclJiZ1ZyZXJwaWlWc1F4UFJ0MGZVUnhNcDJiMTBJSWdYYlJYTHprT1Jkaw?oc=5",
+   "title": "Al Hotel 4Postes le falto un 'poco' de todo",
    "body": ""
   },
   {
@@ -6586,5 +6586,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-11-28T15:26:14Z"
+ "feb_updated": "2026-11-28T23:38:13Z"
 }
