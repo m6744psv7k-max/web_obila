@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:34:16Z",
+ "updated": "2026-11-30T22:28:11Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -6376,6 +6376,13 @@
  ],
  "news_auto": [
   {
+   "date": "2026-11-30",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJocU0tZ2RzbG96ZnlLWGROYWotVlZRM1JIcmJSTHdlSDFnUG43Q3piY1lqT3VnenFyZnBmRkJBMkgyTDZRSktGcHMwai1zUGkyWTVjeU1WQ3ZoS1kxalpSUE9BSmk0OWtFc3FzV2pxRlRESUxxd1dZd1FwY0tEVlRzSkxxNTJHdGFwX0tHZVl0LXoxdlhEVWVBN1lmRjVCOUxvTlZUaDNKQWFWeUlfUlloMEk2dw?oc=5",
+   "title": "El Hotel 4Postes gana tranquilidad",
+   "body": ""
+  },
+  {
    "date": "2026-11-29",
    "src": "Deportes Ávila",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UTN2TmNlbEdpX3AzVlpQb1N5SG1FZlZFN29BMDdTSW5PSlFDcUYwU3hPWmhsSmxmV0NKVFA5LUhHZDRaakxuVjVCMDNjNnJneUJ0UE1GVW1CN2NmbllHVw?oc=5",
@@ -6577,14 +6584,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3pQN0VZQnBILTN5T09heXNjN2I0X2ZSaGRnOVcwUGxnMEpvMWpUVzBEU25WellwTDB5NzAxNU8xRTFNQ3FHQVo4MWJlbWFjd0ZDZ19TVWpoRUJYM0ZtN242ZTlLWkRIbEdyQzlGUkxZcnRBbGE5ZDcwVU02S1ByUkVmYXhvMmh6RWthREtoUTZJM2FHZmU2ZEt5elYySHlnR3R2bEtmWDNsMWtxWXNCV2s3b1hEbkVpQ1E?oc=5",
    "title": "El Óbila lanza su campaña de abonados",
    "body": ""
-  },
-  {
-   "date": "2026-08-31",
-   "src": "Tribuna de Ávila.",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWNRNjZEMzZzbkkzeVJ3bjZVOEs4YlBLRzUyaGJNUEx2cVNjaVd5NzBzUDAzNlV0Qm5HTnZtM0tUV2JlZWZqZHdTRXhLN0VERnllV3M2Q2JOd0tJSGpQT21CbTNmWWIxMkp2YnhKd0JNT29yVUFiM3pQckVMYlFNMnNTWExlSFVHRHhzX3Eyc2xZcEhnc3pRNGE4VWxmQU1fTEpIeWZn?oc=5",
-   "title": "Esdras Sánchez de la Cruz, nuevo directo de juego del Óbila",
-   "body": ""
   }
  ],
- "feb_updated": "2026-11-30T10:34:15Z"
+ "feb_updated": "2026-11-30T22:28:10Z"
 }
