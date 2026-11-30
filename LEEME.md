@@ -33,3 +33,11 @@ lee la clasificación, los resultados y el próximo partido del primer equipo
 Fuera de Claude no existe el panel de administración. Por eso no funcionan: la subida de fotos a la galería,
 las fichas de plantilla, el formulario de inscripciones (muestra el correo y el teléfono del club) y
 los patrocinadores añadidos desde el panel. Los logos de patrocinadores se incluyen enviándome las imágenes.
+
+## Resultados de la cantera (FBCyL) automáticos
+- `scripts/fbcyl.py` lee los PDF de resultados de FBCyL (uno por competición) y actualiza marcadores, fechas y horas en `data.json`.
+- Se ejecuta **sábados y domingos cada 3 h** (00:05, 03:05… hora UTC) y el **lunes a las 6:30 UTC**, además de al pulsar *Run workflow*.
+- Nunca borra partidos ni marcadores: solo corrige o añade. La clasificación la recalcula la web.
+- Si FBCyL cambia el PDF y no se puede leer, la ejecución sale en rojo en la pestaña Actions y se mantiene el último dato.
+- Para añadir un equipo (Mini Azul, liga de Lebronto) escribe su número de competición en `COMPETICIONES` dentro de `scripts/fbcyl.py`.
+- Sube también `scripts/fbcyl.py` y el nuevo `actualizar.yml` al repositorio.

@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: '15 */3 * * *'
     - cron: '*/5 14-22 * * 5,6,0'
+    - cron: '5 */3 * * 6,0'   # cantera FBCyL: sábados y domingos cada 3 h (UTC)
+    - cron: '30 6 * * 1'      # lunes temprano: recoge lo del domingo noche
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,11 +26,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install beautifulsoup4
+      - run: pip install beautifulsoup4 pypdf
       - name: Actualizar datos
         id: upd
         continue-on-error: true
         run: python scripts/update.py ${{ github.event.schedule == '*/5 14-22 * * 5,6,0' && '--live' || '' }}
+      - name: Actualizar cantera (FBCyL)
+        id: cantera
+        continue-on-error: true
+        if: github.event.schedule == '5 */3 * * 6,0' || github.event.schedule == '30 6 * * 1' || github.event_name != 'schedule'
+        run: python scripts/fbcyl.py
       - name: Guardar cambios
         id: save
         run: |
@@ -45,6 +52,6 @@ jobs:
       - id: deployment
         if: github.event.schedule != '*/5 14-22 * * 5,6,0' || steps.save.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
-      - name: Avisar si falló la lectura de la FEB
-        if: steps.upd.outcome == 'failure'
+      - name: Avisar si falló alguna lectura (FEB o FBCyL)
+        if: steps.upd.outcome == 'failure' || steps.cantera.outcome == 'failure'
         run: exit 1
