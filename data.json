@@ -1,231 +1,231 @@
 {
- "updated": "2026-11-26T10:10:20Z",
+ "updated": "2026-11-30T10:33:25Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
+    9,
     8,
-    7,
     1,
-    718,
-    568
+    828,
+    654
    ],
    [
     2,
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    9,
     8,
-    7,
     1,
-    655,
-    566
+    736,
+    643
    ],
    [
     3,
     "DE MORRO FINO CANTBASKET04",
-    8,
+    9,
     7,
-    1,
-    730,
-    670
+    2,
+    816,
+    780
    ],
    [
     4,
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    8,
+    "IRUKI TAKE",
+    9,
     6,
-    2,
-    658,
-    601
+    3,
+    737,
+    677
    ],
    [
     5,
-    "IRUKI TAKE",
-    8,
-    5,
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    9,
+    6,
     3,
-    661,
-    611
+    735,
+    682
    ],
    [
     6,
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    8,
+    9,
     5,
-    3,
-    685,
-    687
+    4,
+    751,
+    763
    ],
    [
     7,
     "ULACIA ZKE",
-    8,
+    9,
     4,
-    4,
-    669,
-    635
+    5,
+    756,
+    729
    ],
    [
     8,
-    "SAN PRUDENCIO",
-    8,
-    3,
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    9,
+    4,
     5,
-    591,
-    630
+    755,
+    830
    ],
    [
     9,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    8,
+    "TABIRAKO BAQUE",
+    9,
     3,
-    5,
-    624,
-    678
+    6,
+    643,
+    661
    ],
    [
     10,
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    8,
+    "SAN PRUDENCIO",
+    9,
     3,
-    5,
-    659,
-    745
+    6,
+    657,
+    699
    ],
    [
     11,
-    "TABIRAKO BAQUE",
-    8,
-    2,
+    "LISDATA BEZANA",
+    9,
+    3,
     6,
-    580,
-    601
+    742,
+    785
    ],
    [
     12,
-    "LISDATA BEZANA",
-    8,
-    2,
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    9,
+    3,
     6,
-    648,
-    698
+    684,
+    741
    ],
    [
     13,
     "BALONCESTO LA FLECHA",
-    8,
+    9,
     2,
-    6,
-    639,
-    721
+    7,
+    724,
+    817
    ],
    [
     14,
     "MEGACALZADO ARDOI",
+    9,
+    1,
     8,
-    0,
-    8,
-    534,
-    640
+    603,
+    706
    ]
   ],
   "j1": [
    [
-    "IRUKI TAKE",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "DE MORRO FINO CANTBASKET04",
+    "110-86",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536718"
+   ],
+   [
     "SAN PRUDENCIO",
-    "100-62",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536713"
+    "MEGACALZADO ARDOI",
+    "66-69",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536720"
+   ],
+   [
+    "LISDATA BEZANA",
+    "ULACIA ZKE",
+    "94-87",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536722"
    ],
    [
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "TABIRAKO BAQUE",
-    "74-80",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536710"
-   ],
-   [
-    "DE MORRO FINO CANTBASKET04",
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "92-87",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536716"
-   ],
-   [
-    "MEGACALZADO ARDOI",
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "72-77",
-    "21/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536714"
-   ],
-   [
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "79-65",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536715"
-   ],
-   [
-    "ULACIA ZKE",
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "102-108",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536712"
-   ],
-   [
     "BALONCESTO LA FLECHA",
-    "LISDATA BEZANA",
-    "92-77",
-    "22/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536711"
+    "96-85",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536723"
+   ],
+   [
+    "TABIRAKO BAQUE",
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "63-60",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536717"
+   ],
+   [
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "IRUKI TAKE",
+    "66-76",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536721"
+   ],
+   [
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "77-81",
+    "28/11",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536719"
    ]
   ],
   "j2": [
    [
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "DE MORRO FINO CANTBASKET04",
-    "28/11 · 18:30",
-    ""
-   ],
-   [
-    "SAN PRUDENCIO",
-    "MEGACALZADO ARDOI",
-    "28/11 · 19:00",
-    ""
-   ],
-   [
-    "LISDATA BEZANA",
-    "ULACIA ZKE",
-    "28/11 · 19:00",
-    ""
-   ],
-   [
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "BALONCESTO LA FLECHA",
-    "28/11 · 19:00",
-    ""
-   ],
-   [
-    "TABIRAKO BAQUE",
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "28/11 · 19:00",
-    ""
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "04/12 · 20:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
    ],
    [
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
     "IRUKI TAKE",
-    "28/11 · 20:00",
-    ""
+    "LISDATA BEZANA",
+    "05/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536726"
    ],
    [
+    "DE MORRO FINO CANTBASKET04",
     "RESTAURANTE LOS ARCOS CB SOLARES",
+    "05/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
+   ],
+   [
+    "MEGACALZADO ARDOI",
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "05/12 · 19:45",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
+   ],
+   [
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "28/11 · 20:30",
-    ""
+    "SAN PRUDENCIO",
+    "06/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536728"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "TABIRAKO BAQUE",
+    "06/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536724"
+   ],
+   [
+    "ULACIA ZKE",
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "06/12 · 18:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
    ]
   ],
-  "round": 9
+  "round": 10
  },
  "STAT": {
   "senior-m-1": {
@@ -6374,6 +6374,196 @@
    "manual": true
   }
  ],
- "news_auto": [],
- "feb_updated": "2026-11-26T10:20:00Z"
+ "news_auto": [
+  {
+   "date": "2026-11-29",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UTN2TmNlbEdpX3AzVlpQb1N5SG1FZlZFN29BMDdTSW5PSlFDcUYwU3hPWmhsSmxmV0NKVFA5LUhHZDRaakxuVjVCMDNjNnJneUJ0UE1GVW1CN2NmbllHVw?oc=5",
+   "title": "El Óbila recupera el vuelo",
+   "body": ""
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUFqWGVxM0t3YXpBaWJRYTc0YlJZN2ozQU5RalNaNnhudkRFUlZ1dzNXTFNzSlZkdUIwWElyWGRScHdOTkhfRnBwY1pud2JFWGR4eTZYcm15ZVBJdWhXVEtYdVZmS3EyS3hJbEV6Ynh3OVRKV2NEcjAtd0tqSFJ1V1JPb3JBbEhXZEFudzU5Z253d01mdE9vT0JfU1dHaEJWM1Y5bThKeDB0ZHMxNzNsUFRMbm5GWm9aSGwwWmE2WVR1STBYa0x5ZU5wbG1nVVBYQkE?oc=5",
+   "title": "La Flecha, nueva ocasión en el CUM para el Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX29rWHZMaWRybEZOc1F6RER4RTBYa3FkbXp5dXV4amdydGlTXzA2bThwaWJzZ2RyMnlKR0J3MG1ZS25mQVhaS29JSzUwNEZnb0JxNFRDTU1McVU5RXJ3aUI2Y0w2VXhDRnViU2ZXV2VGTmowM2lXMEJyclBjZmdoTlBWS1paSWs0Y0FEUlp3bkRQdXcxZXV6SC1sbld0Rnp3OXVqUmd0cVVZVjFnaVliQQ?oc=5",
+   "title": "La Flecha llega al CUM Carlos Sastre y en el Óbila no hay margen para nuevas sorpresas",
+   "body": ""
+  },
+  {
+   "date": "2026-11-04",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbURnbzhEbm05NV9ZaTJqckc3SldkcFk4dENLb05rZUNRYjZtTWZyYnEyVUQtVjJkeTIyWE41MmcwNElkV0ZUUkRrNVRIbG8tbnhMdldTU3FoNi0wN1hTQk5YTkxGMmcwbVBQb2NYd0VGT2oyc2Z6VGlXR0gxQjFuZm9LTDI2OEZJNWwyRFlXTDh6d3BSQ3dPaW1JX1JSdnkxd295TlNXM0hudU4wZGxn?oc=5",
+   "title": "El Hotel 4Postes no reacciona",
+   "body": ""
+  },
+  {
+   "date": "2026-10-31",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1Y3WTFfbUNXM2ZKOHM4RlFVZmVvazl5S1loUGd6NWdXcS1JY0tRcVc5SlkyMEQwQ2xrUVIxZmNnU2FYTURYcGFfVWVCMC1Pa3JaZHI3UVllT25JRjBmWS14TS1JVDJDSktUb3d4TnJPU184VEJJWWxfNmNRRHpUX3dNcXotbEhKamx1TEFHVlhuVks1YXcxY1NOOU1RM1dnSUc3OXhhTmlvNTBJU3NpUzFrdGN2ZnZtekVYdDN2Z0RTeVhxWDJqZDVJai10UQ?oc=5",
+   "title": "El Hotel 4Postes se queda cerca en un ajustado final",
+   "body": ""
+  },
+  {
+   "date": "2026-10-26",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFJhRXo0VGRkdUpZbXo3eEdxS0NMOWd4V0tib1hhY1BzeVpHRkgzZWs4UkQ0b19XQkdyZ2pQMXFkWWluNTlGWnRCZEJWd2pGYjFfZ1lVQWNia0F6T29LZm5rYkVDOGZaOVJvZ1FFa1plREliNEFHSXQtQmpualp0eWF4Y2RrMGpGUjJsUkR1Ql95TF9LdDZxSGRzSVEzdC1OdV9LV0U0YVcyTERMenJKY2w4OEJ0Rl91dTRRSTRXemMwNEJwTkFnUWZ3?oc=5",
+   "title": "Toque de atención para el 4Postes Ávila Auténtica",
+   "body": ""
+  },
+  {
+   "date": "2026-10-11",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYndYLTY4NHVnLTRhRl8zN01neEtBS2E1V1RSSzZIazZGVHZ5ZUU2OVdzNUNNOVdWdk83QnI1bnVfLXhrWEhmZzdUdXIwaXM3LWZkbkxrSGhUZWxYcHBOaXhNYkY2VjV4N3loaHcwOEZYNEVGWURIR2EyWHpmeGx4OFpJWjZVOGttNFZfdTdJS1BlS0ppT0E3Yw?oc=5",
+   "title": "El Óbila resurge en el último cuarto y conquista su primera victoria",
+   "body": ""
+  },
+  {
+   "date": "2026-10-10",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0dyVmthSHdveGdiSnEwMXR5WGN2dDVOSUlxRko5VXl1LURNN1dDUWtKaDlxS2FTeW1TRXNxcTRDRV9PUWhwVmFLVlFrYmN0dzExbGJxaEotV2lXZEU1WGtzZFdsU3pTVEFQd1RCZl9DbXhQTlpudGtGblBVQW1GUmRMU01peUZDSjhxaG1tcmtVYlppQTBQQ3lWQlJVdDI2VHhjQTlLT0F1OWxfSk5uODNlcjQ?oc=5",
+   "title": "El Hotel 4Postes se impone (98-87) a Universidad de Deusto creyendo",
+   "body": ""
+  },
+  {
+   "date": "2026-10-03",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTllBMWk4UmZGNEpzcDhEYVVOS2taNlE3MkxjWkhEc2J3ejYzTEJVUFdqWGhjSG4zc2dxekYtb1NzbDZCNWxKd2N2b3JMcGZ0bEdTajJUaVFCdTF2NGxlRVJEdVBKbGVfNktLYkRvajZfRERuU0hkdlotaFptMjNXeGVZYVBmdWZmSUhTekxIRTY4ME1reEptaVNtV2x1WVF5NEJJM0pqanFfdnFSa042NV9VQVVGMXQ0NHR0MnpVMUliNGs?oc=5",
+   "title": "Mucho Cantbasket para el nuevo Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-10-02",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHprWThqMDlpTHJTeHVRUHFmVEx5WWRNYmxqbUVfTWtYUm94cVlfYkFPTUJmUlQyZ3pUUGZmblkxbG8xU1paSk42WDlKeE1GNHFDakYxLWwwRnVoUm90SmNRMWpUdURzZ3ZoTjVKS0lBQkVtVEZiUzhtNEtONkNzajhPaDQwbGp6SXh4d1pObzRVZFdTWDMteXV6OE9tbTN5NEs5NTRNMVlvTFZmeno0cTJkZW4wdk5hMzBZXzBKeGJRRXdxT3hMN1pCaTBSVmFJVXNN?oc=5",
+   "title": "Las ganas mandan en el inicio de curso del Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-09-26",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDNTdFlybFgxeVVySDFLeWJmQzBkcXI4MUNoYURWWDMzSWlvWTV6MnVqQVRSRkhGLW9WQzF4X2hoa29zeGNCU1JaN2Z1VTdFQlgxZ29FaWZNWTRWWmpIYXN1NTFSYkVDdG1nR0o0WjhnQ21qVGhocm0zY1hnQjJuU0xXQ0VCQXNSaHlFc1VFWHhET2Nac0FsR2dGTUJJUGdfQ3Y4QjZvV2RWUGtDVTlKVVJsaUVKYzVlbE5tcllVNzVXQ1prTnJIMEdrVWE4MEVxdGZ1ZmFQbV8zUQ?oc=5",
+   "title": "Derrota del Hotel 4Postes en el último ensayo de pretemporada",
+   "body": ""
+  },
+  {
+   "date": "2026-09-17",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOODVlSTFIbUh5cjVPdzQ5X2MzLVFSSFNOSkZKM1Z6VVZNVWxheEpfenBadW5rT3dwdGNYbmJmQndaZV8xTFpodGVzdTBDSnhmU1h6UHBZS2ExM0pZT0ZYaVZuMXFrRXBxcm9OT3RQdDVkYlAxVDVWbzZ5ZTlhMC16Ti1tbGkwSW1tdVZrT0JfZWY5N3Z0dUJiNTRZNG5Vb3J2c3k0bnlTY1Vqb0lPYklXTGNRV1BkTEsyM19JaU92LVI0ZnRjM0txaUJR?oc=5",
+   "title": "El Hotel 4Postes estrena su casillero de triunfos",
+   "body": ""
+  },
+  {
+   "date": "2026-09-16",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0ZlQ2wwMlRxbkNtZ2FuNUFKVm13a0QyU00wX2VBWDdXWWd3WHRXbVhTdHNvMFBsMWRzaTlWbzNQNmdnSjJtckI0a0NkREpJenExVWpZeVNPRFQ2alpudV9pQXJyek9jcW9UV0djOWNGN2dGZ2JoeTgzZFpnU2xQbnRQN3R6NFo2bFVjc3hwb1doYnY1ajQtRUswYTNMb1VTeV9lV2Y5ejZZYmlHSlV5eWhUU0NvNVZZU3AwTjZDRWxxWlU?oc=5",
+   "title": "Primera ocasión para ver al Óbila en directo",
+   "body": ""
+  },
+  {
+   "date": "2026-09-12",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWE1XV0hxemxQUUxSbmhlendkUEZkNTFjRU9acWNmLVNHUmJfOU81V1J0VmRnMnVrdzR6T19Tc0o5Q1VEbG4wSVB5bVhXSXlJR2RuZThpVXE4ZVRLNFJaeFVlTFI4amxQVHNtdkNORXUwblRlSkxPM1NlZV9CMjdKemk2M0I2NzM1WHpvS3ZSejZHVTlrdUpUZy0tRFphc3BxcFVLZjFFdXdNY3duV1QzUWVNRFNwckQ5SG1YWHFKenpWanlpTVE0c1paV3dJdw?oc=5",
+   "title": "Hotel 4Postes Ávila Auténtica se estrena con derrota (100-70)",
+   "body": ""
+  },
+  {
+   "date": "2026-09-09",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHc0XzZRcWRfSElYbzd1Y2Y2N3M1cEdySW5sT1BXMnJtQmhtTlh6NGVNTnEyN0FyTGk4R2U1LTFyYUxseFA5X2FyYVFwbGJHODJBWG9wUkpUR2xoNmFXM2VsUWpEdHlzRXlKeDROc0JQcExiWWFzN3RwTE1mZlo5aEZzUkFjVEFfeTBBT2xqYlhGZTFBY09aaVg5REYxZmhDNTBNX0RjNnJwOUxuWnhaNk5n?oc=5",
+   "title": "Primeras citas para el Óbila CB",
+   "body": ""
+  },
+  {
+   "date": "2026-09-03",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjFvUURTekNoT2NRYV9XYnVwSVdkQVlzTTlrUUpLcDNIMGtSQlRKaGo3cnh1YmxGWUxveFBoVkt0NXpGNnJhcUM0ZGxXUGVEeWI3OGc2SEVfQWM1dXNldnBQSFNZR0J5OWkzLXBsVzlOOE5aR0JkenB2X0NDanoxanZ4aE55NTJkckpXck9OZWpicnJoQ2p3Y0JzX29qbzR0VWJXRE56OWhkQ3RLNnNDTA?oc=5",
+   "title": "Un nuevo Óbila para \"divertirse\"",
+   "body": ""
+  },
+  {
+   "date": "2026-09-01",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3pQN0VZQnBILTN5T09heXNjN2I0X2ZSaGRnOVcwUGxnMEpvMWpUVzBEU25WellwTDB5NzAxNU8xRTFNQ3FHQVo4MWJlbWFjd0ZDZ19TVWpoRUJYM0ZtN242ZTlLWkRIbEdyQzlGUkxZcnRBbGE5ZDcwVU02S1ByUkVmYXhvMmh6RWthREtoUTZJM2FHZmU2ZEt5elYySHlnR3R2bEtmWDNsMWtxWXNCV2s3b1hEbkVpQ1E?oc=5",
+   "title": "El Óbila lanza su campaña de abonados",
+   "body": ""
+  },
+  {
+   "date": "2026-08-31",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWNRNjZEMzZzbkkzeVJ3bjZVOEs4YlBLRzUyaGJNUEx2cVNjaVd5NzBzUDAzNlV0Qm5HTnZtM0tUV2JlZWZqZHdTRXhLN0VERnllV3M2Q2JOd0tJSGpQT21CbTNmWWIxMkp2YnhKd0JNT29yVUFiM3pQckVMYlFNMnNTWExlSFVHRHhzX3Eyc2xZcEhnc3pRNGE4VWxmQU1fTEpIeWZn?oc=5",
+   "title": "Esdras Sánchez de la Cruz, nuevo directo de juego del Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-08-27",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjgteUdZX1A3T0hTcGREaGdiMFZTQXB6V1lUZTNXYXEyemFxaEdBd3cxekh5RlBFeE8zMkhFTGg4YkpYWnRpVWRwNy1WQUFsMjhEYzRJZWtLTlgwNGF4bjFNcjF6d3J4LTd1ZndpcWNVbVFDaG1WVEludWRrWlZWTWVFLUJOa3NqTEo4cy1rNDZUR3dhQ0tCY1dCU1QtdHFjQThSMkFELVVDWHNGUkFZOWYyX2g5N21EWFp0eWEzY1VtTVZMOEdR?oc=5",
+   "title": "Agustín Fernández, al primer equipo del Óbila CB",
+   "body": ""
+  },
+  {
+   "date": "2026-08-25",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDlUVlByaHVDZV9xUW15Q255clYwT3k3cEFGcktFNFFxUjRtZG00S0RteWZZVm5QcDRES3AxaFhEODV6N0JxQ0pYb3h0NF80SzZKVFR0NUQ0M1dURjJ5dlRod0tRa2VOeTBOd2hXZk5LVUREQ293NFZGREE2dVFBeXBhQWpIUWxpMGZER3lTV050aHd0SE8wWWltUUxtSHpoUWpUTS1Yb0Z5MFhaVGxJZlBmV2pPX0dT?oc=5",
+   "title": "Francisco Quirós regresa al Óbila CB para incorporarse al Tercera FEB",
+   "body": ""
+  },
+  {
+   "date": "2026-08-25",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU09sakRkUVhXZm51OE05ZkFuVlFkZU5xUXJremFDQ0YwcGtsS3IzcEZGLVd2a0VKMmpMTk9KQ09rSGRqc1hZdUJZV0hVSXRMZTcyXzdITms0Wk1ScU9RWXdldE9jd3lfZkNCY2dwUXAtUFg1Mk1PNGhCT2hLMFdzbTV3aElpNjY2YlZ3eWdsTjJVZy1YNWtKMmZCUGtBNS1RYWxmcQ?oc=5",
+   "title": "El Óbila recupera a Fran Quirós para la temporada 2026/27",
+   "body": ""
+  },
+  {
+   "date": "2026-08-21",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWZEenVPM0lRb0lidENKUUVBa21SMzdTbmJLYldBWWhmVkMxbkNkdFpXTVNiMm5BZUJBQ2FlZnlpYTVpNEZ1OXU3d1lWYlFueEpwNlU5WERreFJHeDJ2NDIzODlHUHd2LVFoT3JORThjNjJVcmcwSjhLVjRvN3VibW1GbmFnYVRIUS05WDZGYXprYzA3RXpiZzc4anJaem1MQk5kVW5CQmJlSS1iVm5yZEFNTFhUTWhBTWZ1b3hZU0V6RFBtUW9mQkljWVN2VklaS3JB?oc=5",
+   "title": "Ricardo Peñalver, con ficha en el primer equipo del Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-08-18",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZlhhY1d5aVNqQzMxS1ctOHJCMGxvV0drLWJrbHI4OHN6Tm9SOXFtSzZrQXE5V3FvaVBiVzFma1hablhvRkhBSUwyZE5CSWNxaThlQWhwMjRFWmhlWURzbDM4bkNnVnRNcXBHbGlwZnJJcXhGWnZ2YXlIUWoxNkRTbDJlS0hfcDB2U2lpdTMzMlRVMjhaZzQ0?oc=5",
+   "title": "El base Anxo Iglesias, segundo fichaje del Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-08-17",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU01nSHhHWmFaZElhaUN5QnhYZzBnVmt5enRCNHRQcmVRMW5GVG9tWElhQTVEdTIwVGI3VGlHSEY4RnF4LXlUbV9ic09BZVdLbWZ2SXQ4YXlhSHUwRmZnMFBlR2xWa2xmb3U2eUhpd1VpdFludDJabnZ4ay0xZUEwT0wtMlE4ZWNpSHFqUEFINkhpdDl2MVI0RnF1T3dqZndZMHlFaUtVLW1wTUVWWWx0ZklITzFtUExhbjJsVFRGcnVzWkJYeU83RHFyNA?oc=5",
+   "title": "El base Anxo Iglesias, segundo fichaje del Óbila CB",
+   "body": ""
+  },
+  {
+   "date": "2026-08-12",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUdOaG43VHJIWnBuQmpwT3MtaWtEcnJwb2NVRjhyVTVYY0JoMVd2c290MUNWQ1FmZkZDZWdLNnR3amZsdU1lcjBmYTNSWnJ5OVF4Tm16M0VaSTJuT0pOeG85NnVRNm8yNkt4Q1hQUFB6VWx3dHdBR2pLNjZHZ05GWjF6WThaZmNWb0o4RDg0YnMtaFl3UlpsRUhwSlFtaEE?oc=5",
+   "title": "El capitán Alberto Martín, cuarta renovación del Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-08-11",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZENZemktWkZJblhHMGVuY3F6d2E2QndfWWZNOGQwU2JxT1Bzc0xaN0tEd29YckwyRU55dWZTQVZHNjhyVWltX0NSWGtoTEcwYXpmVUpUSW52UGNIcnc0NjQyVlA4UlR3LTF5SDBvMU5DMXNWMGk2NVJTOG9sSlNZZ2x6TVI5N19acHA0OEhyWk9kY0R3RnJGRUNmRXNITHBLWEdCekt4RDRWRlA3QVNZckxYYjd2MzNxRXpuZVVJX2dUR05HVmFLc01aVThGTXNHNkQ3TVlR?oc=5",
+   "title": "Mauro Carretero se consolida en el primer equipo del Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-07-28",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWxFZVo2cnJqT05keDlwSFFweFVOWjlPQ2Y2NTZLZVQtQ0lwMU5rT0FZdF85SEp4R0ZtVlRrcU4xMXhNaC1QcjJ6cmdoSUYwWDE3VXJvUnhIQlN6ejJ4TFdXSEhHYzFvb1BMMmhFWW1EREptTFFrQ1JvNUJQdzdGVkdTaU9yS2xGRmN3S19oUUk1ajM3el8yeWdjWVMtV1JtWnlLdWg4N1hQZllKSGpVXzRfZDdndm9sSUJrYTZB?oc=5",
+   "title": "El Óbila ya conoce el calendario de la Tercera FEB para la temporada 2026/27",
+   "body": ""
+  }
+ ],
+ "feb_updated": "2026-11-30T10:33:25Z"
 }
