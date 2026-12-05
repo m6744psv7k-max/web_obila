@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T20:44:08Z",
+ "updated": "2026-12-05T02:53:09Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
+    10,
     9,
-    8,
     1,
-    828,
-    654
+    909,
+    723
    ],
    [
     2,
@@ -105,11 +105,11 @@
    [
     12,
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    9,
+    10,
     3,
-    6,
-    684,
-    741
+    7,
+    753,
+    822
    ],
    [
     13,
@@ -132,62 +132,14 @@
   ],
   "j1": [
    [
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "DE MORRO FINO CANTBASKET04",
-    "110-86",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536718"
-   ],
-   [
-    "SAN PRUDENCIO",
-    "MEGACALZADO ARDOI",
-    "66-69",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536720"
-   ],
-   [
-    "LISDATA BEZANA",
-    "ULACIA ZKE",
-    "94-87",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536722"
-   ],
-   [
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "BALONCESTO LA FLECHA",
-    "96-85",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536723"
-   ],
-   [
-    "TABIRAKO BAQUE",
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "63-60",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536717"
-   ],
-   [
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "IRUKI TAKE",
-    "66-76",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536721"
-   ],
-   [
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "77-81",
-    "28/11",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536719"
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "69-81",
+    "04/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
    ]
   ],
   "j2": [
-   [
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "04/12 · 20:30",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
-   ],
    [
     "IRUKI TAKE",
     "LISDATA BEZANA",
@@ -223,9 +175,51 @@
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
     "06/12 · 18:30",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
+   ],
+   [
+    "TABIRAKO BAQUE",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536731"
+   ],
+   [
+    "SAN PRUDENCIO",
+    "DE MORRO FINO CANTBASKET04",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536733"
+   ],
+   [
+    "LISDATA BEZANA",
+    "MEGACALZADO ARDOI",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536735"
+   ],
+   [
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "IRUKI TAKE",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536736"
+   ],
+   [
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "12/12 · 20:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536734"
+   ],
+   [
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "13/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536732"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "ULACIA ZKE",
+    "13/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536737"
    ]
   ],
-  "round": 10
+  "round": 11
  },
  "STAT": {
   "senior-m-1": {
@@ -6586,5 +6580,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-12-04T20:44:07Z"
+ "feb_updated": "2026-12-05T02:53:08Z"
 }
