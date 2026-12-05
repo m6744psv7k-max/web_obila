@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:48:59Z",
+ "updated": "2026-12-05T20:23:48Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -24,29 +24,29 @@
    [
     3,
     "DE MORRO FINO CANTBASKET04",
-    9,
-    7,
+    10,
+    8,
     2,
-    816,
-    780
+    901,
+    847
    ],
    [
     4,
     "IRUKI TAKE",
-    9,
-    6,
+    10,
+    7,
     3,
-    737,
-    677
+    815,
+    739
    ],
    [
     5,
     "RESTAURANTE LOS ARCOS CB SOLARES",
-    9,
+    10,
     6,
-    3,
-    735,
-    682
+    4,
+    802,
+    767
    ],
    [
     6,
@@ -96,11 +96,11 @@
    [
     11,
     "LISDATA BEZANA",
-    9,
+    10,
     3,
-    6,
-    742,
-    785
+    7,
+    804,
+    863
    ],
    [
     12,
@@ -137,21 +137,23 @@
     "69-81",
     "04/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "IRUKI TAKE",
     "LISDATA BEZANA",
-    "05/12 · 18:00",
+    "78-62",
+    "05/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536726"
    ],
    [
     "DE MORRO FINO CANTBASKET04",
     "RESTAURANTE LOS ARCOS CB SOLARES",
-    "05/12 · 19:00",
+    "85-67",
+    "05/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "MEGACALZADO ARDOI",
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
@@ -6370,6 +6372,13 @@
  ],
  "news_auto": [
   {
+   "date": "2026-12-05",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3g5NmhGMUZCTU5scDFiMWZUUDA5VENybVhWOUR5UTBtOFJOM2YzZWV5ZjU1azRfLTNKUkp5blYyZkEtTjROZUtwZlh2djRYXzdfaW5jTFp6dWxfbzI2cm9VTVRoX3FLUmlTQTMxZDNsTTBtMUVJbWpXUEZLR2RPR2RyZ053aThodEYzOE9pUW9NZHZpRGxtcGpUZFdKQUEyVVBxejZYWQ?oc=5",
+   "title": "El Óbila busca equilibrar su balance ante un Ulacia ZKE inexpugnable en defensa",
+   "body": ""
+  },
+  {
    "date": "2026-11-30",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJocU0tZ2RzbG96ZnlLWGROYWotVlZRM1JIcmJSTHdlSDFnUG43Q3piY1lqT3VnenFyZnBmRkJBMkgyTDZRSktGcHMwai1zUGkyWTVjeU1WQ3ZoS1kxalpSUE9BSmk0OWtFc3FzV2pxRlRESUxxd1dZd1FwY0tEVlRzSkxxNTJHdGFwX0tHZVl0LXoxdlhEVWVBN1lmRjVCOUxvTlZUaDNKQWFWeUlfUlloMEk2dw?oc=5",
@@ -6571,14 +6580,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnczbno3NDhjVW5mSER0OHFZc2dxcUc3THR0cmE2WjBtT3JKZzlBVHFuRmt4M0R5c25iak1aV201OU52LWhlT2gzNmdZbDNIOHJ4WU1LMjF0cWpxcElUaHpWVjRZQW1qb280bU44U2NYQmM5UkpaeHp2SFpzRDJzalJKaW56cVU4Q2RJWmlVVFpBV1FEbWxNcmpHQ0RzQ1dZaEVZLUg0VVI?oc=5",
    "title": "El Óbila tropieza en su debut liguero: Cantbasket 04 se impone 96-78 en Santander",
    "body": ""
-  },
-  {
-   "date": "2026-10-03",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTllBMWk4UmZGNEpzcDhEYVVOS2taNlE3MkxjWkhEc2J3ejYzTEJVUFdqWGhjSG4zc2dxekYtb1NzbDZCNWxKd2N2b3JMcGZ0bEdTajJUaVFCdTF2NGxlRVJEdVBKbGVfNktLYkRvajZfRERuU0hkdlotaFptMjNXeGVZYVBmdWZmSUhTekxIRTY4ME1reEptaVNtV2x1WVF5NEJJM0pqanFfdnFSa042NV9VQVVGMXQ0NHR0MnpVMUliNGs?oc=5",
-   "title": "Mucho Cantbasket para el nuevo Hotel 4Postes",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-05T11:48:59Z"
+ "feb_updated": "2026-12-05T20:23:47Z"
 }
