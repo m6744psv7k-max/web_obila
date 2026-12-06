@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:23:48Z",
+ "updated": "2026-12-06T02:17:51Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -51,11 +51,11 @@
    [
     6,
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    9,
-    5,
+    10,
+    6,
     4,
-    751,
-    763
+    829,
+    840
    ],
    [
     7,
@@ -123,11 +123,11 @@
    [
     14,
     "MEGACALZADO ARDOI",
-    9,
+    10,
     1,
-    8,
-    603,
-    706
+    9,
+    680,
+    784
    ]
   ],
   "j1": [
@@ -151,15 +151,16 @@
     "85-67",
     "05/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "MEGACALZADO ARDOI",
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "05/12 · 19:45",
+    "77-78",
+    "05/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
     "SAN PRUDENCIO",
@@ -6582,5 +6583,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-12-05T20:23:47Z"
+ "feb_updated": "2026-12-06T02:17:50Z"
 }
