@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:45:45Z",
+ "updated": "2026-12-06T20:25:18Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -15,11 +15,11 @@
    [
     2,
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    9,
+    10,
     8,
-    1,
-    736,
-    643
+    2,
+    807,
+    716
    ],
    [
     3,
@@ -60,38 +60,38 @@
    [
     7,
     "ULACIA ZKE",
-    9,
-    4,
+    10,
     5,
-    756,
-    729
+    5,
+    850,
+    799
    ],
    [
     8,
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    9,
+    "SAN PRUDENCIO",
+    10,
     4,
-    5,
-    755,
-    830
+    6,
+    730,
+    770
    ],
    [
     9,
-    "TABIRAKO BAQUE",
-    9,
-    3,
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    10,
+    4,
     6,
-    643,
-    661
+    825,
+    924
    ],
    [
     10,
-    "SAN PRUDENCIO",
-    9,
+    "TABIRAKO BAQUE",
+    10,
     3,
-    6,
-    657,
-    699
+    7,
+    714,
+    749
    ],
    [
     11,
@@ -114,11 +114,11 @@
    [
     13,
     "BALONCESTO LA FLECHA",
-    9,
-    2,
+    10,
+    3,
     7,
-    724,
-    817
+    812,
+    888
    ],
    [
     14,
@@ -158,27 +158,30 @@
     "77-78",
     "05/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
     "SAN PRUDENCIO",
-    "06/12 · 18:00",
+    "71-73",
+    "06/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536728"
    ],
    [
     "BALONCESTO LA FLECHA",
     "TABIRAKO BAQUE",
-    "06/12 · 18:00",
+    "88-71",
+    "06/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536724"
    ],
    [
     "ULACIA ZKE",
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "06/12 · 18:30",
+    "94-70",
+    "06/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "TABIRAKO BAQUE",
     "TEKNEI BIZKAIA ZORNOTZA",
@@ -6583,5 +6586,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-12-06T11:45:44Z"
+ "feb_updated": "2026-12-06T20:25:17Z"
 }
