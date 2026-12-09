@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:42:59Z",
+ "updated": "2026-12-09T20:45:36Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -6377,16 +6377,23 @@
  "news_auto": [
   {
    "date": "2026-12-07",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXBMeUZSenpIeHZLajdDbXhwX01EVHBueW43MnFRLWpTbEVzdHBaVzVrRURscUFlQ2cxLWNMZlY5Sk9OR3hoZHpDZVNlNUpYcl9Pb3p5OXh1VVV0cUFUTFpLMFEzc3FOY0lRYlJwcVFGc0pfRUc2UmU0U0dpZE9vRm1hUTZXUUhO?oc=5",
+   "title": "Naufragio verderón en Zarautz: el Ulacia arrolla al Óbila",
+   "body": ""
+  },
+  {
+   "date": "2026-12-07",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWxpTEo4OEx0ODREaU9SenhHZUowNWYyTUR6MVNQZUhPV1lBNUVDZWt1ZVQ3NlYwWWRpMG5nemNlNkhLS2puVWFBLU9ZZzRLMXVqbk9CUUduNVFmMFNKMXNFazVoR0FCdUZteDJlSjJ1U25ZNHNMZ3RYekpsSFpEUHJ6NHFqVFNBS0xMSmk4djdUcE9OQ1pCYVJDdEFxUklnT1dxcldyQ3ItMU1QRVhseXNXYzZwSm85enZHWm53?oc=5",
    "title": "Por debajo de los 80 puntos, sin opciones para el Hotel 4Postes",
    "body": ""
   },
   {
-   "date": "2026-12-07",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXBMeUZSenpIeHZLajdDbXhwX01EVHBueW43MnFRLWpTbEVzdHBaVzVrRURscUFlQ2cxLWNMZlY5Sk9OR3hoZHpDZVNlNUpYcl9Pb3p5OXh1VVV0cUFUTFpLMFEzc3FOY0lRYlJwcVFGc0pfRUc2UmU0U0dpZE9vRm1hUTZXUUhO?oc=5",
-   "title": "Naufragio verderón en Zarautz: el Ulacia arrolla al Óbila",
+   "date": "2026-12-06",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWljSnZLVF9WVWtxNkllb1BoZDBkTjhTR3Ixb1Zwa0hscENXSWdULXJnRGFzdl9YeVJnUTN5YXVaYjlEdHZpVzIxNXVDenpVMHh3VUZpbFpPMXA3WHllOEJZMWMtdzlKYWN1REtmNk5jSW5kYW5oay10bnk2Y0hhTVJ6aEl1akJtZC1UQ3ZaaGVDeFoxMjRnbE5mdldVUHBhdENoOGo0RzA5RUJxckprRGRmM3dIWGZqUGJybm0yWC16eExyX2FCYmFrLVhhUQ?oc=5",
+   "title": "El Hotel 4Postes se trae una dura derrota de Zarautz",
    "body": ""
   },
   {
@@ -6471,6 +6478,13 @@
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkJfcG9HbWZvbTZqS0FvbUpXc1R1aWY1b0JXU3NOWTVkTVRxZWFYazMyRE05ZWJoRHlaYUhlM2J2eDlsRUo0T1AtTVF2a1VMdzBLZ3QxbXBWTmt1TmFfcHdYMEVYeTAtNkluVzRiTDYyNm1TUUx0TDhXN0FSeEZlc21YWUZXYUlYdkJsUmVLWWJFcG9kMmx2THF0SWYwLWxzZjdjYks4a1ZLbDM2cW55Rks3S01UZw?oc=5",
    "title": "ElHotel 4postes 'aprende' a competir",
+   "body": ""
+  },
+  {
+   "date": "2026-11-06",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU1dqNkdWdGhhZVVKbEs0VU1qN051X01ZeklHNkV4eFlVNU14MGRMV1Nxc2VSMHl6dTZvLV83cGRqaFBSaUFoQ1dycW9pV2diNGhhZzFFNHVnQUg3dFVQWGo3a045MDJvRFBSaFpyNGRlb1JXVTcwNlpLcklneGNjekdRc2JDYmlJQUxmS1pEMjM0enlPdlpZY0Jwdy1BUnhDMjJPeDRTM3NRSFQ4blVhRWVYU2ZrVEJqVm5XUEt5QVlfRWUtUG54QktoT3JTaDQ?oc=5",
+   "title": "El Hotel 4Postes vuelve al CUM con cuentas 'pendientes'",
    "body": ""
   },
   {
@@ -6570,14 +6584,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnczbno3NDhjVW5mSER0OHFZc2dxcUc3THR0cmE2WjBtT3JKZzlBVHFuRmt4M0R5c25iak1aV201OU52LWhlT2gzNmdZbDNIOHJ4WU1LMjF0cWpxcElUaHpWVjRZQW1qb280bU44U2NYQmM5UkpaeHp2SFpzRDJzalJKaW56cVU4Q2RJWmlVVFpBV1FEbWxNcmpHQ0RzQ1dZaEVZLUg0VVI?oc=5",
    "title": "El Óbila tropieza en su debut liguero: Cantbasket 04 se impone 96-78 en Santander",
    "body": ""
-  },
-  {
-   "date": "2026-09-26",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDNTdFlybFgxeVVySDFLeWJmQzBkcXI4MUNoYURWWDMzSWlvWTV6MnVqQVRSRkhGLW9WQzF4X2hoa29zeGNCU1JaN2Z1VTdFQlgxZ29FaWZNWTRWWmpIYXN1NTFSYkVDdG1nR0o0WjhnQ21qVGhocm0zY1hnQjJuU0xXQ0VCQXNSaHlFc1VFWHhET2Nac0FsR2dGTUJJUGdfQ3Y4QjZvV2RWUGtDVTlKVVJsaUVKYzVlbE5tcllVNzVXQ1prTnJIMEdrVWE4MEVxdGZ1ZmFQbV8zUQ?oc=5",
-   "title": "Derrota del Hotel 4Postes en el último ensayo de pretemporada",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-09T08:42:59Z"
+ "feb_updated": "2026-12-09T20:45:35Z"
 }
