@@ -350,10 +350,10 @@ const MAIL_URL='enviar.php';
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-id]');if(!b||!confirm('¿Borrar este elemento?'))return;
  try{await DB.doc(b.dataset.c+'/'+b.dataset.id).delete()}catch(x){alert('No se pudo borrar')}});
 
-const FEB={round:9,us:'HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR',
+const FEB={round:11,r1:10,us:'HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR',
 t:[[1, 'TEKNEI BIZKAIA ZORNOTZA', 8, 7, 1, 718, 568], [2, 'CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS', 8, 7, 1, 655, 566], [3, 'DE MORRO FINO CANTBASKET04', 8, 7, 1, 730, 670], [4, 'RESTAURANTE LOS ARCOS CB SOLARES', 8, 6, 2, 658, 601], [5, 'IRUKI TAKE', 8, 5, 3, 661, 611], [6, 'ELABORADOS NATURALES VALLE DE EGÜÉS', 8, 5, 3, 685, 687], [7, 'ULACIA ZKE', 8, 4, 4, 669, 635], [8, 'SAN PRUDENCIO', 8, 3, 5, 591, 630], [9, 'UNIVERSIDAD DEUSTO LOIOLA INDAUTXU', 8, 3, 5, 624, 678], [10, 'HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR', 8, 3, 5, 659, 745], [11, 'TABIRAKO BAQUE', 8, 2, 6, 580, 601], [12, 'LISDATA BEZANA', 8, 2, 6, 648, 698], [13, 'BALONCESTO LA FLECHA', 8, 2, 6, 639, 721], [14, 'MEGACALZADO ARDOI', 8, 0, 8, 534, 640]],
-j1:[['IRUKI TAKE', 'SAN PRUDENCIO', '100-62', '21/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536713'], ['HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR', 'TABIRAKO BAQUE', '74-80', '21/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536710'], ['DE MORRO FINO CANTBASKET04', 'UNIVERSIDAD DEUSTO LOIOLA INDAUTXU', '92-87', '21/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536716'], ['MEGACALZADO ARDOI', 'RESTAURANTE LOS ARCOS CB SOLARES', '72-77', '21/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536714'], ['CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS', 'TEKNEI BIZKAIA ZORNOTZA', '79-65', '22/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536715'], ['ULACIA ZKE', 'ELABORADOS NATURALES VALLE DE EGÜÉS', '102-108', '22/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536712'], ['BALONCESTO LA FLECHA', 'LISDATA BEZANA', '92-77', '22/11', 'https://www.feb.es/competiciones/Partido.aspx?p=2536711']],
-j2:[['TEKNEI BIZKAIA ZORNOTZA', 'DE MORRO FINO CANTBASKET04', '28/11 · 18:30', ''], ['SAN PRUDENCIO', 'MEGACALZADO ARDOI', '28/11 · 19:00', ''], ['LISDATA BEZANA', 'ULACIA ZKE', '28/11 · 19:00', ''], ['HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR', 'BALONCESTO LA FLECHA', '28/11 · 19:00', ''], ['TABIRAKO BAQUE', 'UNIVERSIDAD DEUSTO LOIOLA INDAUTXU', '28/11 · 19:00', ''], ['ELABORADOS NATURALES VALLE DE EGÜÉS', 'IRUKI TAKE', '28/11 · 20:00', ''], ['RESTAURANTE LOS ARCOS CB SOLARES', 'CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS', '28/11 · 20:30', '']]};
+j1:[['ULACIA ZKE', 'HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR', '94-70', '06/12', '']],
+j2:[['HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR', 'IRUKI TAKE', '12/12 · 19:00', '']]};
 const LOGO=document.querySelector('nav img').src;
 const ini=n=>n.split(' ').filter(w=>w.length>2&&!/^(DE|DEL|LOS|LAS)$/.test(w)).slice(0,2).map(w=>w[0]).join('');
 const sh=n=>n===FEB.us?'ÓBILA':n.replace(/^(CONSTRUCCIONES|RESTAURANTE|ELABORADOS NATURALES|UNIVERSIDAD|MEGACALZADO|BALONCESTO|HOTEL)\s/,'').split(' ').slice(0,2).join(' ');
@@ -368,14 +368,17 @@ const badge=n=>isOb(n)?`<img class="bd lg" src="${LOGO}" alt="">`:crest(n)?`<img
 function feb(){
  const me=FEB.t.find(r=>r[1]===FEB.us);
  $('stats').innerHTML=`<div><b>${me[0]}º</b><span>Clasificación</span></div><div><b>${me[2]}</b><span>Jugados</span></div><div><b>${me[5]-me[6]}</b><span>Diferencia</span></div><div><b>${me[5]}</b><span>Puntos a favor</span></div>`;
- const nx=FEB.j2.find(x=>x[0]===FEB.us||x[1]===FEB.us);
- $('nextm').innerHTML=`<div class="mc"><div class="t">${badge(nx[0])}<b>${esc(nx[0]===FEB.us?'Óbila Club de Basket':full(nx[0]))}</b></div><div class="m"><small>JORNADA ${FEB.round||3} · PRÓXIMO PARTIDO</small><h3>VS</h3><div>${nx[2]}</div><div class="cd"></div></div><div class="t">${badge(nx[1])}<b>${esc(nx[1]===FEB.us?'Óbila Club de Basket':full(nx[1]))}</b></div></div>`;
+ const nx=(FEB.j2||[]).find(x=>x[0]===FEB.us||x[1]===FEB.us);
+ const mm=nx&&String(nx[2]).match(/(\d+)\/(\d+)\D+(\d+):(\d+)/),tgt=mm?new Date(+mm[2]>=7?2026:2027,+mm[2]-1,+mm[1],+mm[3],+mm[4]):null;
+ const old=!tgt||tgt.getTime()+3*3600e3<Date.now();
+ if(old){$('nextm').innerHTML='<div class="mc"><div class="m" style="grid-column:1/-1"><small>PRÓXIMO PARTIDO</small><div style="font-size:22px;margin:8px 0">Fecha por confirmar</div><div style="opacity:.8;font-size:13px">En cuanto la federación publique el siguiente partido aparecerá aquí automáticamente.</div></div></div>'}
+ else $('nextm').innerHTML=`<div class="mc"><div class="t">${badge(nx[0])}<b>${esc(nx[0]===FEB.us?'Óbila Club de Basket':full(nx[0]))}</b></div><div class="m"><small>JORNADA ${FEB.round||3} · PRÓXIMO PARTIDO</small><h3>VS</h3><div>${nx[2]}</div><div class="cd"></div></div><div class="t">${badge(nx[1])}<b>${esc(nx[1]===FEB.us?'Óbila Club de Basket':full(nx[1]))}</b></div></div>`;
  if($('nextm2'))$('nextm2').innerHTML=$('nextm').innerHTML;
  $('tab').innerHTML='<tr><th>#</th><th>Equipo</th><th>PJ</th><th>PG</th><th>PP</th><th>PF</th><th>PC</th><th>DIF</th></tr>'+FEB.t.map(r=>`<tr class="${r[1]===FEB.us?'us':''}"><td>${r[0]}</td><td>${csm(r[1])}${esc(r[1]===FEB.us?'ÓBILA · '+sh(r[1])+'…':sh(r[1]))}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6]}</td><td>${r[5]-r[6]}</td></tr>`).join('');
  $('j1').innerHTML=FEB.j1.map(x=>`<div class="fx ${x[0]===FEB.us||x[1]===FEB.us?'us':''}"><span>${csm(x[0])}${esc(sh(x[0]))} – ${csm(x[1])}${esc(sh(x[1]))}</span>${x[4]?`<a href="${esc(x[4])}" target="_blank" rel="noopener" title="Ver estadísticas del partido"><b>${x[2]}</b></a>`:`<b>${x[2]}</b>`}</div>`).join('');
  $('j2').innerHTML=FEB.j2.map(x=>`<div class="fx ${x[0]===FEB.us||x[1]===FEB.us?'us':''}"><span>${csm(x[0])}${esc(sh(x[0]))} – ${csm(x[1])}${esc(sh(x[1]))}</span><i>${x[2]}</i></div>`).join('');
- const mm=nx[2].match(/(\d+)\/(\d+)\D+(\d+):(\d+)/),yy=+mm[2]>=7?2026:2027;const tgt=new Date(yy,+mm[2]-1,+mm[1],+mm[3],+mm[4]);$('h-j1').textContent=`Jornada ${FEB.r1||((FEB.round||3)-1)} · resultados${FEB.note?' '+FEB.note:''}`;$('h-j2').textContent=`Jornada ${FEB.round||3} · próximos partidos`;
- const tick=()=>{const s=Math.max(0,(tgt-Date.now())/1000|0),t=s?`${s/86400|0}d ${s%86400/3600|0}h ${s%3600/60|0}m`:'¡Hoy se juega!';document.querySelectorAll('.cd').forEach(e=>e.textContent=t)};tick();setInterval(tick,30000);
+ $('h-j1').textContent=`Jornada ${FEB.r1||((FEB.round||3)-1)} · resultados${FEB.note?' '+FEB.note:''}`;$('h-j2').textContent=`Jornada ${FEB.round||3} · próximos partidos`;
+ const tick=()=>{if(old)return;const s=Math.max(0,(tgt-Date.now())/1000|0),t=s?`${s/86400|0}d ${s%86400/3600|0}h ${s%3600/60|0}m`:'¡Hoy se juega!';document.querySelectorAll('.cd').forEach(e=>e.textContent=t)};tick();setInterval(tick,30000);
 }
 var _gi,_gt;
 function gsShow(i){const g=window._g||[];if(!g.length||!$('gsm'))return;i=+i||0;_gi=(i%g.length+g.length)%g.length;const x=g[_gi],L=[...document.querySelectorAll('#gal .gl')],cur=L.findIndex(e=>e.classList.contains('on')),nx=L[cur<0?0:1-cur];
