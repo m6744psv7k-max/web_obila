@@ -1,150 +1,228 @@
 {
- "updated": "2026-12-11T09:26:52Z",
+ "updated": "2026-12-11T11:01:46Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
-    8,
-    7,
+    10,
+    9,
     1,
-    718,
-    568
+    909,
+    723
    ],
    [
     2,
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    10,
     8,
-    7,
-    1,
-    655,
-    566
+    2,
+    807,
+    716
    ],
    [
     3,
     "DE MORRO FINO CANTBASKET04",
+    10,
     8,
-    7,
-    1,
-    730,
-    670
+    2,
+    901,
+    847
    ],
    [
     4,
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    8,
-    6,
-    2,
-    658,
-    601
+    "IRUKI TAKE",
+    10,
+    7,
+    3,
+    815,
+    739
    ],
    [
     5,
-    "IRUKI TAKE",
-    8,
-    5,
-    3,
-    661,
-    611
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    10,
+    6,
+    4,
+    802,
+    767
    ],
    [
     6,
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    8,
-    5,
-    3,
-    685,
-    687
+    10,
+    6,
+    4,
+    829,
+    840
    ],
    [
     7,
     "ULACIA ZKE",
-    8,
-    4,
-    4,
-    669,
-    635
+    10,
+    5,
+    5,
+    850,
+    799
    ],
    [
     8,
     "SAN PRUDENCIO",
-    8,
-    3,
-    5,
-    591,
-    630
+    10,
+    4,
+    6,
+    730,
+    770
    ],
    [
     9,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    8,
-    3,
-    5,
-    624,
-    678
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    10,
+    4,
+    6,
+    825,
+    924
    ],
    [
     10,
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    8,
+    "TABIRAKO BAQUE",
+    10,
     3,
-    5,
-    659,
-    745
+    7,
+    714,
+    749
    ],
    [
     11,
-    "TABIRAKO BAQUE",
-    8,
-    2,
-    6,
-    580,
-    601
+    "LISDATA BEZANA",
+    10,
+    3,
+    7,
+    804,
+    863
    ],
    [
     12,
-    "LISDATA BEZANA",
-    8,
-    2,
-    6,
-    648,
-    698
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    10,
+    3,
+    7,
+    753,
+    822
    ],
    [
     13,
     "BALONCESTO LA FLECHA",
-    8,
-    2,
-    6,
-    639,
-    721
+    10,
+    3,
+    7,
+    812,
+    888
    ],
    [
     14,
     "MEGACALZADO ARDOI",
-    8,
-    0,
-    8,
-    534,
-    640
+    10,
+    1,
+    9,
+    680,
+    784
    ]
   ],
   "j1": [
+   [
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "69-81",
+    "04/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
+   ],
+   [
+    "IRUKI TAKE",
+    "LISDATA BEZANA",
+    "78-62",
+    "05/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536726"
+   ],
+   [
+    "DE MORRO FINO CANTBASKET04",
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "85-67",
+    "05/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
+   ],
+   [
+    "MEGACALZADO ARDOI",
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "77-78",
+    "05/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
+   ],
+   [
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "SAN PRUDENCIO",
+    "71-73",
+    "06/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536728"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "TABIRAKO BAQUE",
+    "88-71",
+    "06/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536724"
+   ],
    [
     "ULACIA ZKE",
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
     "94-70",
     "06/12",
-    ""
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
    ]
   ],
   "j2": [
    [
+    "TABIRAKO BAQUE",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536731"
+   ],
+   [
+    "SAN PRUDENCIO",
+    "DE MORRO FINO CANTBASKET04",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536733"
+   ],
+   [
+    "LISDATA BEZANA",
+    "MEGACALZADO ARDOI",
+    "12/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536735"
+   ],
+   [
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
     "IRUKI TAKE",
     "12/12 · 19:00",
-    ""
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536736"
+   ],
+   [
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "12/12 · 20:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536734"
+   ],
+   [
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "13/12 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536732"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "ULACIA ZKE",
+    "13/12 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536737"
    ]
   ],
   "round": 11,
@@ -6481,6 +6559,13 @@
    "body": ""
   },
   {
+   "date": "2026-10-09",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMmtSRm9XclBVRHZXdUY4blBoa285ZW5fNlZuaUJsUEFWUllWR05kc3ExUF9WN1hpb2pQM0ZXV082VDRBUm04WDJHb2NnTDVOM0JsVlp0R1Z1dnprempxbWpBa2FFeWo5ZkR1VWdENGZsNmpOcXlDLWt4a01nUElvVVlvVHN6ajA3aHhRLXRYNU5oUHhvdl9PX0o0cXZraE42aF9sWnFkejAzM3VXUWRiZ3ZYa3FXNmQyQzUxU2ZGbFZ4WFFYai1kQ2VmQk9XeUVyT0s1aXNSMkg1dw?oc=5",
+   "title": "El Hotel 4Postes debuta en casa ante el Universidad de Deusto",
+   "body": ""
+  },
+  {
    "date": "2026-10-05",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTFkcS1sTzZwUmNVWUo4ZDJUSGc2Ri1TajJsbm83dFlRZnFnZjQ1cDdia2xJZ0tYSXQ0Y1poSkwzUF83Z2F1MTcyQzd5VTJlTHpWRHhKS19hWGsycHV4YTlGWGV3Y0hiVUc5M3k2TU1TSEJKcXBzR2s0T245NDc2ckNVNU9qbENpWll2WE1KZzlKSFZKbWp6a2xnZWRmbHN2SlE2ckZwN0NOTVIwYWpNMzlaVDlKM0thMUE?oc=5",
@@ -6493,14 +6578,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnczbno3NDhjVW5mSER0OHFZc2dxcUc3THR0cmE2WjBtT3JKZzlBVHFuRmt4M0R5c25iak1aV201OU52LWhlT2gzNmdZbDNIOHJ4WU1LMjF0cWpxcElUaHpWVjRZQW1qb280bU44U2NYQmM5UkpaeHp2SFpzRDJzalJKaW56cVU4Q2RJWmlVVFpBV1FEbWxNcmpHQ0RzQ1dZaEVZLUg0VVI?oc=5",
    "title": "El Óbila tropieza en su debut liguero: Cantbasket 04 se impone 96-78 en Santander",
    "body": ""
-  },
-  {
-   "date": "2026-09-26",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDNTdFlybFgxeVVySDFLeWJmQzBkcXI4MUNoYURWWDMzSWlvWTV6MnVqQVRSRkhGLW9WQzF4X2hoa29zeGNCU1JaN2Z1VTdFQlgxZ29FaWZNWTRWWmpIYXN1NTFSYkVDdG1nR0o0WjhnQ21qVGhocm0zY1hnQjJuU0xXQ0VCQXNSaHlFc1VFWHhET2Nac0FsR2dGTUJJUGdfQ3Y4QjZvV2RWUGtDVTlKVVJsaUVKYzVlbE5tcllVNzVXQ1prTnJIMEdrVWE4MEVxdGZ1ZmFQbV8zUQ?oc=5",
-   "title": "Derrota del Hotel 4Postes en el último ensayo de pretemporada",
-   "body": ""
   }
  ],
- "feb_updated": "2026-11-26T10:20:00Z"
+ "feb_updated": "2026-12-11T11:01:29Z"
 }
