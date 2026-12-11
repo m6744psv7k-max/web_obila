@@ -9,11 +9,27 @@ from bs4 import BeautifulSoup
 from zoneinfo import ZoneInfo
 
 FEB_URL = 'https://www.feb.es/competiciones/resultados/tercerafeb/3/2026'
+FEB_URLS = [FEB_URL, 'https://baloncestoenvivo.feb.es/resultados/ligaeba/3/2026']
 US = 'HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR'
-UA = {'User-Agent': 'Mozilla/5.0 (web-obila-updater)'}
+UA = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'es-ES,es;q=0.9,en;q=0.5',
+    'Referer': 'https://www.feb.es/',
+}
 
-def get(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read().decode('utf-8', 'replace')
+def get(url, tries=4):
+    """Descarga con reintentos (la FEB devuelve a veces 503 'Backend fetch failed')."""
+    import time
+    err = None
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read().decode('utf-8', 'replace')
+        except Exception as e:
+            err = e
+            print(f'  intento {i + 1}/{tries} fallido en {url}: {e}')
+            if i < tries - 1: time.sleep(8 * (i + 1))
+    raise err
 
 def txt(c): return c.get_text(' ', strip=True)
 
@@ -35,7 +51,8 @@ def parse_feb(html):
                 tds = r.find_all('td')
                 if len(tds) < 4: continue
                 names = [txt(a) for a in tds[0].find_all('a')]
-                if len(names) != 2: raise ValueError('equipos no reconocidos: ' + txt(tds[0]))
+                if len(names) != 2:
+                    print('  fila ignorada (equipos no reconocidos):', txt(tds[0])[:80]); continue
                 res, fecha, hora = txt(tds[1]), txt(tds[2]), txt(tds[3])
                 la = tds[1].find('a')
                 link = urljoin(FEB_URL, la['href']) if la is not None and la.get('href') else ''
@@ -47,11 +64,19 @@ def parse_feb(html):
                 else:
                     nxt.append([names[0], names[1], f'{dd} · {hora}', link])
     m = re.search(r'Pr[oó]xima Jornada\s+(\d+)', page)
-    rnd = int(m.group(1)) if m else None
-    # Solo la última jornada jugada (las que aparecen en la tabla de resultados)
-    if len(t) < 10 or not played or not nxt or rnd is None or not any(r[1] == US for r in t):
+    if m: rnd = int(m.group(1))
+    else:
+        ms = re.findall(r'Resultados Jornada\s+(\d+)', page)
+        rnd = max(map(int, ms)) + 1 if ms else None
+    ms = re.findall(r'Resultados Jornada\s+(\d+)', page)
+    r1 = max(map(int, ms)) if ms else (rnd - 1 if rnd else None)
+    # Mínimo imprescindible: clasificación con el Óbila y algún resultado.
+    # Si no hay próximos partidos (semana de descanso/parón) se publica la lista vacía y la web muestra "fecha por confirmar".
+    if len(t) < 10 or not played or not any(r[1] == US for r in t):
         raise ValueError(f'FEB: datos incompletos (equipos={len(t)}, jugados={len(played)}, próximos={len(nxt)}, jornada={rnd})')
-    return {'us': US, 't': t, 'j1': played, 'j2': nxt, 'round': rnd}
+    out = {'us': US, 't': t, 'j1': played, 'j2': nxt, 'round': rnd or (r1 + 1 if r1 else 3)}
+    if r1: out['r1'] = r1
+    return out
 
 OBILA_RE = re.compile(r'[óo]bila|4\s?postes', re.I)
 BASKET_RE = re.compile(r'baloncesto|basket|tercera\s+feb|\bfeb\b|canasta|triple', re.I)
@@ -99,7 +124,7 @@ def main_live():
     if not hay_partido_ahora(data):
         print('NO_LIVE: sin partidos en juego'); return
     try:
-        nuevo = parse_feb(get(FEB_URL))
+        nuevo = parse_feb(get(FEB_URL, tries=2))
     except Exception as e:
         print('AVISO FEB:', e); return
     if nuevo == data.get('FEB'):
@@ -115,8 +140,14 @@ def main():
     data = json.load(open('data.json', encoding='utf-8'))
     failed = False
     try:
-        data['FEB'] = parse_feb(get(FEB_URL))
-        print('FEB OK: jornada', data['FEB']['round'])
+        last = None
+        for u in FEB_URLS:
+            try:
+                data['FEB'] = parse_feb(get(u)); last = None
+                print('FEB OK (' + u + '): jornada', data['FEB']['round'], '· próximos:', len(data['FEB']['j2'])); break
+            except Exception as e:
+                last = e; print('AVISO FEB en', u, '->', e)
+        if last: raise last
         data['feb_updated'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     except Exception as e:
         failed = True; print('AVISO FEB:', e)
