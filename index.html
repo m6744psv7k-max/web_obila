@@ -517,8 +517,9 @@ document.addEventListener('click',e=>{if(e.target!==b&&!m.contains(e.target))m.c
 document.querySelector('nav').addEventListener('scroll',()=>m.classList.remove('o'));route()})();
 
 var DATA_URL='https://m6744psv7k-max.github.io/web_obila/data.json';
+function _nxOk(F){try{const m=(F.j2||[]).find(x=>x[0]===F.us||x[1]===F.us),r=m&&String(m[2]).match(/(\d+)\/(\d+)\D+(\d+):(\d+)/);return !!r&&new Date(+r[2]>=7?2026:2027,+r[2]-1,+r[1],+r[3],+r[4]).getTime()+3*3600e3>Date.now()}catch(e){return false}}
 function applyData(d){if(!d)return;
- if(d.FEB)Object.assign(FEB,d.FEB);if(d.STAT)Object.assign(STAT,d.STAT);
+ if(d.FEB&&!(_nxOk(FEB)&&!_nxOk(d.FEB)))Object.assign(FEB,d.FEB);if(d.STAT)Object.assign(STAT,d.STAT);
  NEWS_EXT=[...(d.news_manual||[]),...(d.news_auto||[])];
  try{feb()}catch(e){}try{renderNXS();if(/^#t-/.test(location.hash))renderTP(location.hash.slice(3))}catch(e){}try{renderT()}catch(e){}try{render()}catch(e){}try{renderWk()}catch(e){}
  if(d.feb_updated&&$('febn'))$('febn').textContent='Clasificación y resultados actualizados automáticamente el '+new Date(d.feb_updated).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'.';
