@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:26:54Z",
+ "updated": "2026-12-11T23:20:07Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -6377,6 +6377,13 @@
  ],
  "news_auto": [
   {
+   "date": "2026-12-11",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWZWYmxFX1VLdTV6SmdZY1N5bVpDUndGWG9wVGFFRGp0czNpbGcxbWhLVVdUUFowWFd5NnJKWlY4U3lpSkRIaHRST0xIUXNVNG5ScFJqQUhmcWxNQzdTaEZEWWZSNmg5S2tXZ0hCcG90aG1yUnhUSXg3UFNOS2pwLThBT2NOTEY3QkViVFFHbDNtblZOSFZCU2VXa21RVmxOdENBUXU0c3dieVN1ZzV6ZzFwQ3liVzJ3dXc?oc=5",
+   "title": "El Hotel 4Postes quiere un buen final",
+   "body": ""
+  },
+  {
    "date": "2026-12-07",
    "src": "Deportes Ávila",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXBMeUZSenpIeHZLajdDbXhwX01EVHBueW43MnFRLWpTbEVzdHBaVzVrRURscUFlQ2cxLWNMZlY5Sk9OR3hoZHpDZVNlNUpYcl9Pb3p5OXh1VVV0cUFUTFpLMFEzc3FOY0lRYlJwcVFGc0pfRUc2UmU0U0dpZE9vRm1hUTZXUUhO?oc=5",
@@ -6388,6 +6395,13 @@
    "src": "Deportes Ávila",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3g5NmhGMUZCTU5scDFiMWZUUDA5VENybVhWOUR5UTBtOFJOM2YzZWV5ZjU1azRfLTNKUkp5blYyZkEtTjROZUtwZlh2djRYXzdfaW5jTFp6dWxfbzI2cm9VTVRoX3FLUmlTQTMxZDNsTTBtMUVJbWpXUEZLR2RPR2RyZ053aThodEYzOE9pUW9NZHZpRGxtcGpUZFdKQUEyVVBxejZYWQ?oc=5",
    "title": "El Óbila busca equilibrar su balance ante un Ulacia ZKE inexpugnable en defensa",
+   "body": ""
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UTN2TmNlbEdpX3AzVlpQb1N5SG1FZlZFN29BMDdTSW5PSlFDcUYwU3hPWmhsSmxmV0NKVFA5LUhHZDRaakxuVjVCMDNjNnJneUJ0UE1GVW1CN2NmbllHVw?oc=5",
+   "title": "El Óbila recupera el vuelo",
    "body": ""
   },
   {
@@ -6571,21 +6585,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTFkcS1sTzZwUmNVWUo4ZDJUSGc2Ri1TajJsbm83dFlRZnFnZjQ1cDdia2xJZ0tYSXQ0Y1poSkwzUF83Z2F1MTcyQzd5VTJlTHpWRHhKS19hWGsycHV4YTlGWGV3Y0hiVUc5M3k2TU1TSEJKcXBzR2s0T245NDc2ckNVNU9qbENpWll2WE1KZzlKSFZKbWp6a2xnZWRmbHN2SlE2ckZwN0NOTVIwYWpNMzlaVDlKM0thMUE?oc=5",
    "title": "Cantbasket, un test duro para calibrar",
    "body": ""
-  },
-  {
-   "date": "2026-10-04",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnczbno3NDhjVW5mSER0OHFZc2dxcUc3THR0cmE2WjBtT3JKZzlBVHFuRmt4M0R5c25iak1aV201OU52LWhlT2gzNmdZbDNIOHJ4WU1LMjF0cWpxcElUaHpWVjRZQW1qb280bU44U2NYQmM5UkpaeHp2SFpzRDJzalJKaW56cVU4Q2RJWmlVVFpBV1FEbWxNcmpHQ0RzQ1dZaEVZLUg0VVI?oc=5",
-   "title": "El Óbila tropieza en su debut liguero: Cantbasket 04 se impone 96-78 en Santander",
-   "body": ""
-  },
-  {
-   "date": "2026-10-03",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTllBMWk4UmZGNEpzcDhEYVVOS2taNlE3MkxjWkhEc2J3ejYzTEJVUFdqWGhjSG4zc2dxekYtb1NzbDZCNWxKd2N2b3JMcGZ0bEdTajJUaVFCdTF2NGxlRVJEdVBKbGVfNktLYkRvajZfRERuU0hkdlotaFptMjNXeGVZYVBmdWZmSUhTekxIRTY4ME1reEptaVNtV2x1WVF5NEJJM0pqanFfdnFSa042NV9VQVVGMXQ0NHR0MnpVMUliNGs?oc=5",
-   "title": "Mucho Cantbasket para el nuevo Hotel 4Postes",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-11T13:26:54Z"
+ "feb_updated": "2026-12-11T23:20:06Z"
 }
