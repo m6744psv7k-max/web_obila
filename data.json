@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:56:25Z",
+ "updated": "2026-12-13T21:23:59Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -51,20 +51,20 @@
    [
     6,
     "RESTAURANTE LOS ARCOS CB SOLARES",
-    10,
+    11,
     6,
-    4,
-    802,
-    767
+    5,
+    866,
+    850
    ],
    [
     7,
     "ULACIA ZKE",
-    10,
+    11,
     5,
-    5,
-    850,
-    799
+    6,
+    930,
+    888
    ],
    [
     8,
@@ -77,6 +77,15 @@
    ],
    [
     9,
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    11,
+    4,
+    7,
+    836,
+    886
+   ],
+   [
+    10,
     "LISDATA BEZANA",
     11,
     4,
@@ -85,31 +94,22 @@
     922
    ],
    [
-    10,
+    11,
+    "BALONCESTO LA FLECHA",
+    11,
+    4,
+    7,
+    901,
+    968
+   ],
+   [
+    12,
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
     11,
     4,
     7,
     887,
     992
-   ],
-   [
-    11,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    10,
-    3,
-    7,
-    753,
-    822
-   ],
-   [
-    12,
-    "BALONCESTO LA FLECHA",
-    10,
-    3,
-    7,
-    812,
-    888
    ],
    [
     13,
@@ -165,21 +165,23 @@
     "87-72",
     "12/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536734"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "RESTAURANTE LOS ARCOS CB SOLARES",
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "13/12 · 18:00",
+    "64-83",
+    "13/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536732"
    ],
    [
     "BALONCESTO LA FLECHA",
     "ULACIA ZKE",
-    "13/12 · 19:00",
+    "89-80",
+    "13/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536737"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "TEKNEI BIZKAIA ZORNOTZA",
     "RESTAURANTE LOS ARCOS CB SOLARES",
@@ -6375,6 +6377,13 @@
  ],
  "news_auto": [
   {
+   "date": "2026-12-13",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2Nta0liNndrYmFyR1FyWHNBR2REOExVendiQUVIOUttMmNYWFBucE1RZ245eDBmZS0zaG9ORkctWHRiX2VzcmZPQndyWk1WZEF6ams3ZWJmVGxrMUR5Y1p1TDU5eGpfV0dNN1ZhQkNkWmhpOFh3UVpPanhnbS10dHc0cDRpelQ0VldERTlyd0duQmxqaTYwNHFyN052T2c1Q0E0bFZQb19CYWpLTnloZG1aTklnM29HQV80a3lPS3NnQQ?oc=5",
+   "title": "El Óbila roza la gesta pero se le escapa el triunfo en un final de infarto ante el Iruki Take (62-68)",
+   "body": ""
+  },
+  {
    "date": "2026-12-12",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXM3MlhBUzNtZkJ0bVpsMFFla0hSRTNNR1BZLVlTME9mOV9xOXJFYXB1bms1Z3l1TDRWSGlDU2M2eEhJLUpyZV8tSlNWX2JfekdmVWdBR2d0Z2FjbFpMWnRqMU9GYzRITVN1aTBXYll4TnlKc2RZV3dKOXBQbUV6TDd2UkN3NnZRemthTGlkREt4S1VGY0dZTW5Yazl4Y1RZaU1JVExxZWV0eExoM2wxQnptOXVGMDJ0OWkyZQ?oc=5",
@@ -6576,14 +6585,7 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYndYLTY4NHVnLTRhRl8zN01neEtBS2E1V1RSSzZIazZGVHZ5ZUU2OVdzNUNNOVdWdk83QnI1bnVfLXhrWEhmZzdUdXIwaXM3LWZkbkxrSGhUZWxYcHBOaXhNYkY2VjV4N3loaHcwOEZYNEVGWURIR2EyWHpmeGx4OFpJWjZVOGttNFZfdTdJS1BlS0ppT0E3Yw?oc=5",
    "title": "El Óbila resurge en el último cuarto y conquista su primera victoria",
    "body": ""
-  },
-  {
-   "date": "2026-10-10",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0dyVmthSHdveGdiSnEwMXR5WGN2dDVOSUlxRko5VXl1LURNN1dDUWtKaDlxS2FTeW1TRXNxcTRDRV9PUWhwVmFLVlFrYmN0dzExbGJxaEotV2lXZEU1WGtzZFdsU3pTVEFQd1RCZl9DbXhQTlpudGtGblBVQW1GUmRMU01peUZDSjhxaG1tcmtVYlppQTBQQ3lWQlJVdDI2VHhjQTlLT0F1OWxfSk5uODNlcjQ?oc=5",
-   "title": "El Hotel 4Postes se impone (98-87) a Universidad de Deusto creyendo",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-13T05:56:20Z"
+ "feb_updated": "2026-12-13T21:23:58Z"
 }
