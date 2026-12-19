@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T16:57:52Z",
+ "updated": "2026-12-19T21:12:35Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
+    12,
     11,
-    10,
     1,
-    995,
-    785
+    1113,
+    845
    ],
    [
     2,
@@ -33,38 +33,38 @@
    [
     4,
     "DE MORRO FINO CANTBASKET04",
-    11,
+    12,
     8,
-    3,
-    986,
-    939
+    4,
+    1079,
+    1048
    ],
    [
     5,
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    11,
-    7,
+    12,
+    8,
     4,
-    916,
-    912
+    1025,
+    1005
    ],
    [
     6,
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    11,
+    "ULACIA ZKE",
+    12,
     6,
-    5,
-    866,
-    850
+    6,
+    1010,
+    956
    ],
    [
     7,
-    "ULACIA ZKE",
-    11,
-    5,
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    12,
     6,
-    930,
-    888
+    6,
+    926,
+    968
    ],
    [
     8,
@@ -105,107 +105,62 @@
    [
     12,
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    11,
+    12,
     4,
-    7,
-    887,
-    992
+    8,
+    966,
+    1080
    ],
    [
     13,
     "TABIRAKO BAQUE",
-    11,
+    12,
     3,
-    8,
-    776,
-    835
+    9,
+    844,
+    915
    ],
    [
     14,
     "MEGACALZADO ARDOI",
-    11,
-    1,
+    12,
+    2,
     10,
-    739,
-    847
+    827,
+    926
    ]
   ],
   "j1": [
    [
-    "TABIRAKO BAQUE",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "62-86",
-    "12/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536731"
-   ],
-   [
-    "SAN PRUDENCIO",
-    "DE MORRO FINO CANTBASKET04",
-    "92-85",
-    "12/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536733"
-   ],
-   [
-    "LISDATA BEZANA",
-    "MEGACALZADO ARDOI",
-    "63-59",
-    "12/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536735"
-   ],
-   [
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "IRUKI TAKE",
-    "62-68",
-    "12/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536736"
-   ],
-   [
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "87-72",
-    "12/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536734"
-   ],
-   [
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "64-83",
-    "13/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536732"
-   ],
-   [
-    "BALONCESTO LA FLECHA",
-    "ULACIA ZKE",
-    "89-80",
-    "13/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536737"
-   ]
-  ],
-  "j2": [
-   [
     "TEKNEI BIZKAIA ZORNOTZA",
     "RESTAURANTE LOS ARCOS CB SOLARES",
-    "19/12 · 18:30",
+    "118-60",
+    "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536744"
    ],
    [
     "DE MORRO FINO CANTBASKET04",
     "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "19/12 · 19:00",
+    "93-109",
+    "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536742"
    ],
    [
     "TABIRAKO BAQUE",
     "ULACIA ZKE",
-    "19/12 · 19:00",
+    "68-80",
+    "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536738"
    ],
    [
     "MEGACALZADO ARDOI",
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "19/12 · 19:45",
+    "88-79",
+    "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536740"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
     "SAN PRUDENCIO",
@@ -223,10 +178,52 @@
     "LISDATA BEZANA",
     "20/12 · 18:00",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536741"
+   ],
+   [
+    "SAN PRUDENCIO",
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536746"
+   ],
+   [
+    "LISDATA BEZANA",
+    "DE MORRO FINO CANTBASKET04",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536748"
+   ],
+   [
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536749"
+   ],
+   [
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "09/01 · 20:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536747"
+   ],
+   [
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "TABIRAKO BAQUE",
+    "10/01 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536745"
+   ],
+   [
+    "ULACIA ZKE",
+    "IRUKI TAKE",
+    "10/01 · 18:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536751"
+   ],
+   [
+    "BALONCESTO LA FLECHA",
+    "MEGACALZADO ARDOI",
+    "10/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536750"
    ]
   ],
-  "round": 12,
-  "r1": 11
+  "round": 13,
+  "r1": 12
  },
  "STAT": {
   "senior-m-1": {
@@ -6377,6 +6374,13 @@
  ],
  "news_auto": [
   {
+   "date": "2026-12-19",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTh4M0FVa3hNdDUyUGdBWTI4OGcwYXBYQU9XeDRSdm5nUzlwSnBvUngySjh0WG5HV3FXbDR4d3V3T0x1TE0xempBUjJta3prdDNBX0NKS2xVWkVjbGxzakt2R2VwdndZU0RwaXdnTWZhVnhuZUZ4TGRQVExnUDdFejROSFprQUhqaGhSeHJDTjJiSzZhd3c0RzBPTWdTN3NKTFFMNEk2bml0dDBrN3BNSjRlNGJDeThFeUYzV0FSTGZqQQ?oc=5",
+   "title": "El Hotel 4Postes cede ante el colista, Ardoi",
+   "body": ""
+  },
+  {
    "date": "2026-12-18",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbDRUNWFLaWNTNnJTOFUwNjgzcTNNZ25ZcTRqWDdQbFhDUzdrakJWTW9HTEZyZ1FuLWFTdk9RaXNoSmc2b0U0UUV2YjZFeGlDbVJ4REpKZ0FHQ3ZwMGVLdjFoWmZHNFl5M1pSYmRoQXB3ZHE5UkR2b0dBYkpjNXZpcFRyeDZhX0Zra2xjLWc2RE5kRHh2WGpELU14b1ZMOHY5X0UxRFRoWDJLVGY4Vm82MHdiVDcwVndhU1JGWldFNWZJX0k?oc=5",
@@ -6578,14 +6582,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTFEYzVJYXhJX3g0dVpMN0d3SmNjTnJqSWdlem9Sb0Z6NEdWZ2szbGZ5RXdkZjdjV3NPTHNxRGZsb3J0bHNrY3I5RTVjeWtXRW5ZNkkzV3JTTTc0MlhlNnFRVUwwTmEyLUNkRkJBLTBoVDhYSVVWa3dDZ001M2VDWGYzd2NFeTIzV2haX0NWcVAwNkxpVm1DMElnUHhCQ1d5NDhodWdhQWNYQQ?oc=5",
    "title": "Un vendaval cántabro sacude el Carlos Sastre y hunde al Óbila en zona de descenso",
    "body": ""
-  },
-  {
-   "date": "2026-10-24",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFA0MDdnMmt0LXgwRGNvSmZ2NWpSVjZDVmlWTTVCaEk2ZElDbF9Neng5V3JsU2xGdnFTY3lNVmZXcGtkenhWa0xoc296VndrQnFtcFFHQXBxc01BOHZKbjBDQlBpdjNIYVZZOVZCUjBUOHhxcnNtdkQtRndrVjYxRE4zaXYydnNNb01XTVEtWEIxUjFmclJiZ1ZyZXJwaWlWc1F4UFJ0MGZVUnhNcDJiMTBJSWdYYlJYTHprT1Jkaw?oc=5",
-   "title": "Al Hotel 4Postes le falto un 'poco' de todo",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-19T16:57:51Z"
+ "feb_updated": "2026-12-19T21:12:34Z"
 }
