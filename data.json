@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:12:35Z",
+ "updated": "2026-12-19T23:52:06Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -59,6 +59,15 @@
    ],
    [
     7,
+    "SAN PRUDENCIO",
+    12,
+    6,
+    6,
+    913,
+    931
+   ],
+   [
+    8,
     "RESTAURANTE LOS ARCOS CB SOLARES",
     12,
     6,
@@ -67,25 +76,7 @@
     968
    ],
    [
-    8,
-    "SAN PRUDENCIO",
-    11,
-    5,
-    6,
-    822,
-    855
-   ],
-   [
     9,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    11,
-    4,
-    7,
-    836,
-    886
-   ],
-   [
-    10,
     "LISDATA BEZANA",
     11,
     4,
@@ -94,13 +85,22 @@
     922
    ],
    [
-    11,
+    10,
     "BALONCESTO LA FLECHA",
     11,
     4,
     7,
     901,
     968
+   ],
+   [
+    11,
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    12,
+    4,
+    8,
+    912,
+    977
    ],
    [
     12,
@@ -158,15 +158,16 @@
     "88-79",
     "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536740"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
     "SAN PRUDENCIO",
-    "19/12 · 20:30",
+    "76-91",
+    "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536743"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "IRUKI TAKE",
     "BALONCESTO LA FLECHA",
@@ -6381,6 +6382,13 @@
    "body": ""
   },
   {
+   "date": "2026-12-19",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0JwSmhDOFdmbHlzcHhnanZ0MFhSYTVVZE9xb0hTbk1lMnFvLUFYa21WMXFaSUJjX3BqYzRYd1drQlJMS1VxRWtDR0pTMXo0ZGREVlBncVZBcmlsTmQxVXBOMzM3dFRYeVk1dmRIQWl6Q0tMeVRMTU82Qk56d3VzN0VFZ25ITHhQWU5sRmtYRTBHQmdQRWpnNlotV21kRDl4ak1kWDlQMl96eEFQaWRHNVpsUFIzajJSTVNZYlBNbDNjS3Zjd2NSZHY4VUZ1eWNWdDBvazBiTQ?oc=5",
+   "title": "El Óbila cierra 2026 en Navarra con una misión: ganar al colista Megacalzado Ardoi para salir de la zona de descenso",
+   "body": ""
+  },
+  {
    "date": "2026-12-18",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbDRUNWFLaWNTNnJTOFUwNjgzcTNNZ25ZcTRqWDdQbFhDUzdrakJWTW9HTEZyZ1FuLWFTdk9RaXNoSmc2b0U0UUV2YjZFeGlDbVJ4REpKZ0FHQ3ZwMGVLdjFoWmZHNFl5M1pSYmRoQXB3ZHE5UkR2b0dBYkpjNXZpcFRyeDZhX0Zra2xjLWc2RE5kRHh2WGpELU14b1ZMOHY5X0UxRFRoWDJLVGY4Vm82MHdiVDcwVndhU1JGWldFNWZJX0k?oc=5",
@@ -6575,14 +6583,7 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFJhRXo0VGRkdUpZbXo3eEdxS0NMOWd4V0tib1hhY1BzeVpHRkgzZWs4UkQ0b19XQkdyZ2pQMXFkWWluNTlGWnRCZEJWd2pGYjFfZ1lVQWNia0F6T29LZm5rYkVDOGZaOVJvZ1FFa1plREliNEFHSXQtQmpualp0eWF4Y2RrMGpGUjJsUkR1Ql95TF9LdDZxSGRzSVEzdC1OdV9LV0U0YVcyTERMenJKY2w4OEJ0Rl91dTRRSTRXemMwNEJwTkFnUWZ3?oc=5",
    "title": "Toque de atención para el 4Postes Ávila Auténtica",
    "body": ""
-  },
-  {
-   "date": "2026-10-26",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTFEYzVJYXhJX3g0dVpMN0d3SmNjTnJqSWdlem9Sb0Z6NEdWZ2szbGZ5RXdkZjdjV3NPTHNxRGZsb3J0bHNrY3I5RTVjeWtXRW5ZNkkzV3JTTTc0MlhlNnFRVUwwTmEyLUNkRkJBLTBoVDhYSVVWa3dDZ001M2VDWGYzd2NFeTIzV2haX0NWcVAwNkxpVm1DMElnUHhCQ1d5NDhodWdhQWNYQQ?oc=5",
-   "title": "Un vendaval cántabro sacude el Carlos Sastre y hunde al Óbila en zona de descenso",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-19T21:12:34Z"
+ "feb_updated": "2026-12-19T23:52:05Z"
 }
