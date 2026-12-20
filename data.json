@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:15:15Z",
+ "updated": "2026-12-20T21:30:09Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -14,21 +14,21 @@
    ],
    [
     2,
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    12,
+    9,
+    3,
+    969,
+    862
+   ],
+   [
+    3,
     "IRUKI TAKE",
     12,
     9,
     3,
     981,
     882
-   ],
-   [
-    3,
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    11,
-    8,
-    3,
-    879,
-    803
    ],
    [
     4,
@@ -77,15 +77,6 @@
    ],
    [
     9,
-    "LISDATA BEZANA",
-    11,
-    4,
-    7,
-    867,
-    922
-   ],
-   [
-    10,
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
     12,
     4,
@@ -94,13 +85,22 @@
     977
    ],
    [
-    11,
+    10,
     "BALONCESTO LA FLECHA",
     12,
     4,
     8,
     982,
     1066
+   ],
+   [
+    11,
+    "LISDATA BEZANA",
+    12,
+    4,
+    8,
+    926,
+    1012
    ],
    [
     12,
@@ -172,15 +172,16 @@
     "98-81",
     "20/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536739"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
     "LISDATA BEZANA",
-    "20/12 · 18:00",
+    "90-59",
+    "20/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536741"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "SAN PRUDENCIO",
     "TEKNEI BIZKAIA ZORNOTZA",
@@ -6586,5 +6587,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-12-20T17:15:14Z"
+ "feb_updated": "2026-12-20T21:30:08Z"
 }
