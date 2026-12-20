@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:01:59Z",
+ "updated": "2026-12-20T17:15:15Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -15,11 +15,11 @@
    [
     2,
     "IRUKI TAKE",
-    11,
-    8,
+    12,
+    9,
     3,
-    883,
-    801
+    981,
+    882
    ],
    [
     3,
@@ -86,21 +86,21 @@
    ],
    [
     10,
-    "BALONCESTO LA FLECHA",
-    11,
-    4,
-    7,
-    901,
-    968
-   ],
-   [
-    11,
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
     12,
     4,
     8,
     912,
     977
+   ],
+   [
+    11,
+    "BALONCESTO LA FLECHA",
+    12,
+    4,
+    8,
+    982,
+    1066
    ],
    [
     12,
@@ -165,15 +165,16 @@
     "76-91",
     "19/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536743"
-   ]
-  ],
-  "j2": [
+   ],
    [
     "IRUKI TAKE",
     "BALONCESTO LA FLECHA",
-    "20/12 · 12:00",
+    "98-81",
+    "20/12",
     "https://www.feb.es/competiciones/Partido.aspx?p=2536739"
-   ],
+   ]
+  ],
+  "j2": [
    [
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
     "LISDATA BEZANA",
@@ -6585,5 +6586,5 @@
    "body": ""
   }
  ],
- "feb_updated": "2026-12-20T12:01:59Z"
+ "feb_updated": "2026-12-20T17:15:14Z"
 }
