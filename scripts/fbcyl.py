@@ -16,7 +16,7 @@ import json, re, subprocess, sys, tempfile, unicodedata, urllib.request
 from datetime import datetime, timezone
 
 PDF_URL = 'https://www.fbcyl.es/competiciones/resultados/pdf/%s/'
-UA = {'User-Agent': 'Mozilla/5.0 (web-obila-updater)'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'application/pdf,*/*', 'Accept-Language': 'es-ES,es;q=0.9'}
 
 # id de equipo de la web -> (id de competición FBCyL, es_copa)
 # Para añadir un equipo: abrir su grupo en fbcyl.es, copiar el número del final de la dirección.
@@ -58,9 +58,19 @@ CABECERA = re.compile(r'Jornada\s+(\d+)', re.I)
 def lineas_partido(texto):
     """Devuelve [(jornada, 'EQUIPO A - EQUIPO B', marcador|None, 'aaaa-mm-dd', 'hh:mm')]"""
     out, j, en_clasif = [], None, False
+    # Los nombres largos se parten en dos líneas del PDF: se unen las líneas de partido sin fecha con las siguientes.
+    lins, buf = [], ''
     for raw in texto.splitlines():
         l = raw.replace('|', '  ').strip()
         if not l: continue
+        if buf:
+            buf += ' ' + l
+            if FECHA.search(l) or len(buf) > 400: lins.append(buf); buf = ''
+            continue
+        if re.match(r'^\(?\d{5,7}\)?:?\s', l) and not FECHA.search(l): buf = l; continue
+        lins.append(l)
+    if buf: lins.append(buf)
+    for l in lins:
         m = CABECERA.fullmatch(l.strip()) or (CABECERA.match(l) if len(l) < 14 else None)
         if m: j, en_clasif = int(m.group(1)), False; continue
         if l.lower().startswith('clasificaci'): en_clasif = True; continue
@@ -94,6 +104,8 @@ class Equipos:
                 if norm(o).split()[-1] in n.split(): return o
             return None
         if n in self.nombres: return self.nombres[n]
+        junto = {k.replace(' ', ''): v for k, v in self.nombres.items()}   # 'CBPALENCIA' = 'CB Palencia'
+        if n.replace(' ', '') in junto: return junto[n.replace(' ', '')]
         c = [v for k, v in self.nombres.items() if len(n) >= 8 and (k.startswith(n) or n.startswith(k))]
         return c[0] if len(c) == 1 else None
     def separar(self, texto):
