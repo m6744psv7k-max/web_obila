@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '15 */3 * * *'
     - cron: '*/5 14-22 * * 5,6,0'
-    - cron: '5 */3 * * 6,0'   # cantera FBCyL: sábados y domingos cada 3 h (UTC)
+    - cron: '5 */3 * * 6,0'   # sábados y domingos cada 3 h (UTC)
     - cron: '30 6 * * 1'      # lunes temprano: recoge lo del domingo noche
   workflow_dispatch:
 permissions:
@@ -34,7 +34,7 @@ jobs:
       - name: Actualizar cantera (FBCyL)
         id: cantera
         continue-on-error: true
-        if: github.event.schedule == '5 */3 * * 6,0' || github.event.schedule == '30 6 * * 1' || github.event_name != 'schedule'
+        if: github.event.schedule != '*/5 14-22 * * 5,6,0'
         run: python scripts/fbcyl.py
       - name: Guardar cambios
         id: save
