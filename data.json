@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:52:59Z",
+ "updated": "2026-12-23T13:38:15Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
@@ -6407,6 +6407,20 @@
  ],
  "news_auto": [
   {
+   "date": "2026-12-23",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOSExiSVpWalZ2X1lUcjRoWVJCY0dzZGVNWUhvMzhjSzZ6YXFrQkN5dWdQYkhGZXpaN0ZVNHpxMEptVDQxQ0RnZmI1RHJULWRaNkVVWnBiSWtDMXBneVJjWUVNa3hrRFVKVkIzY2Z3?oc=5",
+   "title": "Club Soria Baloncesto",
+   "body": ""
+  },
+  {
+   "date": "2026-12-22",
+   "src": "Flashscore.es",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMU5yM0hrSS1lMVJ6YkMwTjFaeFppSEdDN0h6cmxsNXZyNEdjNHpPTUVrVmVZUXlLMXNZb19tcVA3N01rVUtfUFROQ0twdGF0RUpvdGFHTUcyV1VmTVB0Mkk2dzFydlhkUTU5WTd4WGRfVnFVVmtjQnNOU0kyWE9obHdBMXpBZVViRGdudXhRb0RrcmFnSWc?oc=5",
+   "title": "Cáceres - Óbila CB 69-58",
+   "body": ""
+  },
+  {
    "date": "2026-12-21",
    "src": "Diario de Ávila",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUpTajdDVTlxWnZoVW5Mc01jc2FDLWVoSzB2MFlycmZXREpMbFVQbEJTRFZ0dmZyTzMxSEJHcXI5WHhvYXNrN3RMLXFCN282VUMwMG5DYUNQczVfd3Zza1Zud0RlbzJmS01OcGVWWTlMMW0wM3RQaUdVX2xNUVR0M3RWSXo4ZmtOOWJqUU9xRlBfcDc3VG9KNXpEelNjSW9TUzAwTjdtd3ZfTTdIdHhvUVp2U3d0ZWFGU1VsemtPY2FEb0V5LWtzY0NHZWY?oc=5",
@@ -6415,16 +6429,16 @@
   },
   {
    "date": "2026-12-21",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zZG1PSGFlS3lSYXlUVG9RQlBfamhyeXBUcE9xRF9paG84U2FyVzVPUUlDQThtZGRlVGg3OTd4cktodkpud3ZRbGR4N2dZb2o4Y2Vfc2w0WFBRdEJUOTFxai1qSGlpaklGR0hjbWh3?oc=5",
-   "title": "Club Soria Baloncesto",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0xBR3BqVDRibEwwcGFCeENqaFNEam84LUdjdTA2R1BEQzNsMC01SmtjbHVGdHNWNEZPc1hDTVhlU2thZXo4MEtEUzlhSHRmaGRNU1Z1REY4Z0ZNQ05uZW5GblI1YnhyVk1IUDJGcFZldXZzLVlZNVRfSWkyM3BfTUNmMTdsRmti?oc=5",
+   "title": "El Óbila se queda sin luz al final y cae ante el colista",
    "body": ""
   },
   {
    "date": "2026-12-21",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0xBR3BqVDRibEwwcGFCeENqaFNEam84LUdjdTA2R1BEQzNsMC01SmtjbHVGdHNWNEZPc1hDTVhlU2thZXo4MEtEUzlhSHRmaGRNU1Z1REY4Z0ZNQ05uZW5GblI1YnhyVk1IUDJGcFZldXZzLVlZNVRfSWkyM3BfTUNmMTdsRmti?oc=5",
-   "title": "El Óbila se queda sin luz al final y cae ante el colista",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zZG1PSGFlS3lSYXlUVG9RQlBfamhyeXBUcE9xRF9paG84U2FyVzVPUUlDQThtZGRlVGg3OTd4cktodkpud3ZRbGR4N2dZb2o4Y2Vfc2w0WFBRdEJUOTFxai1qSGlpaklGR0hjbWh3?oc=5",
+   "title": "Club Soria Baloncesto",
    "body": ""
   },
   {
@@ -6562,16 +6576,16 @@
   },
   {
    "date": "2026-11-13",
-   "src": "Deportes Ávila",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSThBSElncjJNT3dVZDRmcjZIOW1mTzJHd25rbm5rTWxSWENkTTlkNkZLVVhoclJxRDdBaTZiZ0hnRFRBUkw0TlhIVjA0STlHRDNrdXk3bHBEaU9RczNSeGdTVXNXeDRSQ2VpbElsQUNJd21LRGFFY2xVblNtdjlSdlBZaUJzRkI5azBnN256SEpETzRmRjcxWHJFNzV3b2lWRk5TMHJBc1gtZVFycVVsVmRHUFdDWlM5U1RuQg?oc=5",
-   "title": "El Óbila, a romper la maldición y lograr su primera victoria a domicilio en la cancha del Bezana",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHQ2U25LU0hEdmVEcDJIcmZCZTRZZWFqQk8wQUFQU0p5Wklyejh2Q3Jjd19RQ1A1SmwxMThWNDV1RWRGMU83V0NidjRKNkN2VW51V2g0XzAxMHFRd2liRnlZY1JNeXRnY1F5N204Z21jUVFsaFgyaHF0ZlR5RlR0NVg2YW5FZmtkYVpNNFhURzJ3ZG1BTzBMcXpJRTJHNFNER1hGb3BVT1FIdGlZenJYVnY4dG5HaDAxWWVFQ01WUC05ZWpuYWEyUTZTUXNrRnpuUHhGcWpKN2g?oc=5",
+   "title": "El Hotel 4Postes, con ambición y ganas ante el Lisdata Bezana",
    "body": ""
   },
   {
    "date": "2026-11-13",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHQ2U25LU0hEdmVEcDJIcmZCZTRZZWFqQk8wQUFQU0p5Wklyejh2Q3Jjd19RQ1A1SmwxMThWNDV1RWRGMU83V0NidjRKNkN2VW51V2g0XzAxMHFRd2liRnlZY1JNeXRnY1F5N204Z21jUVFsaFgyaHF0ZlR5RlR0NVg2YW5FZmtkYVpNNFhURzJ3ZG1BTzBMcXpJRTJHNFNER1hGb3BVT1FIdGlZenJYVnY4dG5HaDAxWWVFQ01WUC05ZWpuYWEyUTZTUXNrRnpuUHhGcWpKN2g?oc=5",
-   "title": "El Hotel 4Postes, con ambición y ganas ante el Lisdata Bezana",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSThBSElncjJNT3dVZDRmcjZIOW1mTzJHd25rbm5rTWxSWENkTTlkNkZLVVhoclJxRDdBaTZiZ0hnRFRBUkw0TlhIVjA0STlHRDNrdXk3bHBEaU9RczNSeGdTVXNXeDRSQ2VpbElsQUNJd21LRGFFY2xVblNtdjlSdlBZaUJzRkI5azBnN256SEpETzRmRjcxWHJFNzV3b2lWRk5TMHJBc1gtZVFycVVsVmRHUFdDWlM5U1RuQg?oc=5",
+   "title": "El Óbila, a romper la maldición y lograr su primera victoria a domicilio en la cancha del Bezana",
    "body": ""
   },
   {
@@ -6601,22 +6615,8 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU1dqNkdWdGhhZVVKbEs0VU1qN051X01ZeklHNkV4eFlVNU14MGRMV1Nxc2VSMHl6dTZvLV83cGRqaFBSaUFoQ1dycW9pV2diNGhhZzFFNHVnQUg3dFVQWGo3a045MDJvRFBSaFpyNGRlb1JXVTcwNlpLcklneGNjekdRc2JDYmlJQUxmS1pEMjM0enlPdlpZY0Jwdy1BUnhDMjJPeDRTM3NRSFQ4blVhRWVYU2ZrVEJqVm5XUEt5QVlfRWUtUG54QktoT3JTaDQ?oc=5",
    "title": "El Hotel 4Postes vuelve al CUM con cuentas 'pendientes'",
    "body": ""
-  },
-  {
-   "date": "2026-10-31",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1Y3WTFfbUNXM2ZKOHM4RlFVZmVvazl5S1loUGd6NWdXcS1JY0tRcVc5SlkyMEQwQ2xrUVIxZmNnU2FYTURYcGFfVWVCMC1Pa3JaZHI3UVllT25JRjBmWS14TS1JVDJDSktUb3d4TnJPU184VEJJWWxfNmNRRHpUX3dNcXotbEhKamx1TEFHVlhuVks1YXcxY1NOOU1RM1dnSUc3OXhhTmlvNTBJU3NpUzFrdGN2ZnZtekVYdDN2Z0RTeVhxWDJqZDVJai10UQ?oc=5",
-   "title": "El Hotel 4Postes se queda cerca en un ajustado final",
-   "body": ""
-  },
-  {
-   "date": "2026-10-30",
-   "src": "Diario de Ávila",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMXZwUFRjUFk1ZDFPYnZIT19Sd3ZJeUF2d1dieEkzZnBzZ0UzSXFGVkFreXdNMy1HV1g3YUNxMmVjQmJkTmllNXc1WWE1cERURnUzRU12cGtYVXFKUEIweVFnRV9QUERIZjJMOUdvY0VKTTZNRGhZdVBIWmlPenh2TEItS3RPaXhsS3NyV01ZNl91V1F2NkFjZkFhSzZnbG9sZF9lcU5jZDQybjdHSmlCeFlfWUczX091WG9J?oc=5",
-   "title": "Hotel 4Postes, a recuperar sensaciones y volver a ganar",
-   "body": ""
   }
  ],
- "feb_updated": "2026-12-23T05:52:58Z",
+ "feb_updated": "2026-12-23T13:38:15Z",
  "cantera_updated": "2026-12-14T13:46:58Z"
 }
